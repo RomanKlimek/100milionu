@@ -232,7 +232,26 @@ details p{color:var(--mute);margin:10px 0 0}
 <div id="lb" role="dialog" aria-modal="true" aria-label="Zvětšená tapeta"><button class="tg" type="button" id="lbx">Zavřít ✕</button><img alt=""></div>
 
 <style>
-.feat{background:linear-gradient(135deg,#12210f,#0b0e10 55%);border-top:1px solid var(--line)}
+.feat{background:#0b0e10;border-top:1px solid var(--line)}
+.cam{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:start;border:1px solid #2c5a2c;padding:clamp(22px,4vw,56px);background:#0d1215}
+.camh{font-size:clamp(40px,4.4vw,72px);line-height:1;margin:20px 0}.camh em{display:block;font-style:normal;color:var(--g)}
+.cammono{font:500 12px "IBM Plex Mono",monospace;letter-spacing:.22em;color:#9aa5a8;margin:0 0 26px}
+.camarrow{width:104px;color:var(--g);filter:drop-shadow(0 0 3px rgba(168,255,62,.7)) drop-shadow(0 0 10px rgba(168,255,62,.4));animation:neonf 7.8s linear infinite;margin-bottom:30px}.camarrow svg{display:block;width:104px;height:48px}
+@keyframes neonf{0%,18%,22%,25%,53%,57%,100%{opacity:1}20%,24%,55%{opacity:.35}}
+.scene{border:1px solid #2c5a2c;padding:22px;background:#0f1517}
+.sct{display:flex;justify-content:space-between;gap:10px;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.16em;color:#b9c2c4}.scl{color:var(--g)}
+.scbox{position:relative;margin-top:18px;min-height:230px;background-image:linear-gradient(rgba(168,255,62,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(168,255,62,.05) 1px,transparent 1px);background-size:26px 26px;overflow:hidden}
+.scbox .c1,.scbox .c2{position:absolute;top:0;width:22px;height:22px;border-top:2px solid var(--g)}.scbox .c1{left:0;border-left:2px solid var(--g)}.scbox .c2{right:0;border-right:2px solid var(--g)}
+.sctext{position:absolute;left:26px;right:120px;bottom:22px;display:flex;flex-direction:column;gap:12px}.sctext span{font:500 11px "IBM Plex Mono",monospace;letter-spacing:.2em;color:#b9c2c4}
+.sctext b{font:800 clamp(26px,2.7vw,42px)/1 "Barlow Condensed",sans-serif;color:var(--g);text-shadow:0 0 18px rgba(168,255,62,.35);overflow-wrap:anywhere}
+.scspr{position:absolute;right:18px;bottom:0;width:98px;height:140px;background:url(walk.png) -588px 0/784px 140px no-repeat;image-rendering:pixelated;transform:scale(1.1);transform-origin:bottom right}
+.camlead{font-weight:800;font-size:clamp(20px,1.8vw,26px);line-height:1.35;margin:0 0 20px}
+.camp{font-size:clamp(16px,1.3vw,19px);line-height:1.7;color:#dfe4e2;margin:0 0 18px}.camp b{color:var(--ink)}
+.camsteps{display:grid;gap:22px;margin:30px 0}.camsteps>div{border-left:1px solid #2c5a2c;padding-left:24px}
+.camsteps span{font:500 12px "IBM Plex Mono",monospace;letter-spacing:.16em;color:var(--g)}.camsteps b{display:block;font-size:20px;margin:8px 0 6px}.camsteps p{margin:0;color:#9aa5a8}
+@media(max-width:900px){.cam{grid-template-columns:minmax(0,1fr)}.scspr{transform:scale(.85)}}
+@media(prefers-reduced-motion:reduce){.camarrow{animation:none}}
+
 .mock{position:relative;border:1px solid var(--line);overflow:hidden}
 .mock img{width:100%;display:block;filter:brightness(.75)}
 .mock .ph{position:absolute;left:8%;top:10%;width:46%;background:rgba(10,12,14,.92);border:1px solid #3a4447;padding:14px;font-size:14px}
@@ -244,19 +263,31 @@ details p{color:var(--mute);margin:10px 0 0}
 .st b{font-family:"IBM Plex Mono",monospace;font-size:14px;font-weight:700;color:var(--g)}.st p{margin:0}.st strong{display:block;font-size:17px}
 </style>
 <div class="manif" aria-hidden="true"><span>JEDEN NÁLEZ.</span><b>+</b><span>DVĚ VOLBY.</span><b>+</b><span>TVŮJ DALŠÍ TAH.</span><span style="color:var(--g)">100 MILIONŮ</span></div>
-<section id="jmeno" class="feat reveal"><div class="w two">
-<div class="mock"><img src="jmeno.jpg" alt="Kurýr a zvonící telefon mezi kufry" loading="lazy">
-<div class="ph"><b>● ZPRÁVA OD</b><div class="me">@TVOJE_JMENO</div><div>Neznámé číslo</div><div>Máma</div></div>
-<span class="lbl">Ukázka · skutečná scéna se liší</span></div>
-<div><div class="tag">CHCEŠ SE OBJEVIT V DALŠÍM DÍLU?</div><h2>Tvoje jméno. Přímo v příběhu.</h2>
-<p class="lead">Nejen se dívej – nech celé publikum vidět své jméno. Nejlepší komentáře zapíšeme do scény: do telefonu, na zvonek v domě, na SPZ auta nebo kamkoli, kam se příběh vydá.</p>
-<div class="steps">
-<div class="st"><b>01</b><p><strong>Hlasuj v komentářích</strong>Napiš A nebo B a proč. Čím lepší nápad, tím větší šance.</p></div>
-<div class="st"><b>02</b><p><strong>Vybereme nejlepší</strong>Po uzavření hlasování vybereme komentáře, které nás nejvíc bavily.</p></div>
-<div class="st"><b>03</b><p><strong>Staň se součástí příběhu</strong>Tvoje jméno se objeví ve scéně a dostaneš vlastní spis v Archivu. Zdarma.</p></div>
+<section id="jmeno" class="feat reveal"><div class="w"><div class="cam">
+<div class="caml">
+<div class="amono">CHCEŠ SE OBJEVIT V DALŠÍM DÍLU?</div>
+<h2 class="camh">Tvoje jméno.<em>Přímo v příběhu.</em></h2>
+<p class="cammono">JEDEN KOMENTÁŘ. TVOJE JMÉNO. TVŮJ MOMENT.</p>
+<div class="camarrow" aria-hidden="true"><svg viewBox="0 0 104 48" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 24h90M72 4l22 20-22 20"/></svg></div>
+<div class="scene">
+<div class="sct"><span>SCÉNA / TVŮJ MOMENT</span><span class="scl">● V PŘÍBĚHU</span></div>
+<div class="scbox"><i class="c1"></i><i class="c2"></i>
+<div class="sctext"><span>NA OBRAZOVCE.</span><b>@TVOJE_JMENO</b><span>SOUČÁST PŘÍBĚHU.</span></div>
+<div class="scspr" aria-hidden="true"></div>
+</div></div>
 </div>
-<a class="btn f" href="https://www.instagram.com/truecrime.cz/reels/">Jdu hlasovat ↗</a></div>
-</div></section>
+<div class="camr">
+<p class="camlead">Nejen se dívej. Nech celé publikum vidět své jméno.</p>
+<p class="camp">Nejlepší komentáře zapíšeme přímo do scény – do telefonu, na zvonek, na SPZ auta nebo kamkoli, kam se příběh vydá. Uvidí to <b>tisíce diváků</b> na Instagramu, YouTube i TikToku.</p>
+<p class="camp">Je to <b>zdarma</b>. Stačí napsat dobrý komentář pod nejnovější díl.</p>
+<div class="camsteps">
+<div><span>01 / NAPIŠ KOMENTÁŘ</span><b>Hlasuj A nebo B.</b><p>Napiš, co má hrdina udělat – a proč. Čím lepší nápad, tím větší šance.</p></div>
+<div><span>02 / VYBEREME NEJLEPŠÍ</span><b>Udělej z toho svůj moment.</b><p>Po uzavření hlasování vybereme komentáře, které nás nejvíc bavily – první, nejvtipnější, nejchytřejší.</p></div>
+<div><span>03 / OBJEVÍŠ SE V DÍLU</span><b>Staň se součástí příběhu.</b><p>Tvoje @jméno bude ve scéně a dostaneš vlastní spis v Archivu. Kde přesně, závisí na příběhu.</p></div>
+</div>
+<a class="btn f pulse" href="https://www.instagram.com/truecrime.cz/reels/" target="_blank" rel="noopener">Jdu komentovat ↗</a>
+</div>
+</div></div></section>
 
 <style>
 #archiv{border-top:1px solid var(--line)}
