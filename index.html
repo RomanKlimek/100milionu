@@ -36,6 +36,13 @@ h2{letter-spacing:.005em}
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
 <style>.hero h1 span.tc{opacity:0;color:inherit;text-shadow:inherit}.hero h1 span.tc.on{opacity:1}.hero h1 span.tcur{display:inline-block;width:.07em;height:.82em;background:var(--g);color:transparent;margin-left:.08em;vertical-align:-.02em;font-size:1em;animation:tblink 1s steps(1) infinite;overflow:hidden}@keyframes tblink{50%{opacity:0}}</style>
 <style>i.tci{font-style:normal;display:inline}.tcur2{display:inline-block;width:.07em;height:.82em;background:var(--g);margin-left:.08em;vertical-align:-.02em;animation:tblink 1s steps(1) infinite}</style>
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="100 MILIONŮ">
+<meta property="og:title" content="100 MILIONŮ – Ty rozhodneš"><meta property="og:description" content="Našel jsi 100 milionů. Co uděláš? Interaktivní seriál, kde o ději rozhoduješ v komentářích – a tvoje jméno se může objevit v příběhu.">
+<meta property="og:url" content="https://100milionu.vercel.app/"><meta property="og:image" content="https://100milionu.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="cs_CZ">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b0e10">
+<meta name="description" content="Našel jsi 100 milionů. Co uděláš? Interaktivní seriál, kde o ději rozhoduješ v komentářích – a tvoje jméno se může objevit v příběhu.">
 </head>
 <body>
 
@@ -50,8 +57,8 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 .nl a{text-decoration:none;color:var(--mute);font-weight:600;font-size:14px;white-space:nowrap}.nl a:hover{color:var(--ink)}
 .tg{flex:none;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px 'DM Sans',sans-serif;cursor:pointer}
 .gcta{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:40px;padding:0 18px;line-height:1;background:var(--g);color:#0b1a0c;font:800 14px "DM Sans",sans-serif;text-decoration:none;animation:epulse 3.9s ease-in-out infinite}.gcta:hover{filter:brightness(1.1)}
-.fctl{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;gap:8px}.fctl .tg{background:rgba(16,20,23,.92);backdrop-filter:blur(6px);font:500 12px "IBM Plex Mono",monospace;letter-spacing:.06em;min-height:36px}
-@media(max-width:600px){.fctl{left:auto;right:8px;bottom:8px;gap:6px}.fctl .tg{min-height:32px;padding:0 9px;font-size:10px}.fctl #mot span{font-size:0}.fctl #mot span::before{content:"⏸";font-size:13px}.fctl #mot[aria-pressed=true] span::before{content:"▶"}.fctl #mus span{font-size:0}.fctl #mus span::before{content:"♪";font-size:14px}.pc .price{font-size:30px}.logo b i{display:none}.hero h1 span{white-space:normal!important}.gcta{padding:0 10px;gap:8px;font-size:12px}.fctl{right:10px;bottom:10px}}
+.fctl{position:absolute;right:16px;bottom:16px;z-index:5;display:flex;gap:8px}.fctl .tg{background:rgba(16,20,23,.92);backdrop-filter:blur(6px);font:500 12px "IBM Plex Mono",monospace;letter-spacing:.06em;min-height:36px}
+@media(max-width:600px){.fctl{right:8px;bottom:8px;gap:6px}.fctl .tg{min-height:32px;padding:0 9px;font-size:10px}.fctl #mot span{font-size:0}.fctl #mot span::before{content:"⏸";font-size:13px}.fctl #mot[aria-pressed=true] span::before{content:"▶"}.fctl #mus span{font-size:0}.fctl #mus span::before{content:"♪";font-size:14px}.pc .price{font-size:30px}.logo b i{display:none}.hero h1 span{white-space:normal!important}.gcta{padding:0 10px;gap:8px;font-size:12px}.fctl{right:10px;bottom:10px}}
 .trans{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 26px;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.18em;color:#7d8a8e;margin-bottom:22px}.trans .tb{color:var(--g)}.trans i{font-style:normal;animation:tblink 1s steps(1) infinite}
 .btn,.abtn,.gcta,.aenter,.kc,.dossier,.parts button,.ep{transition:transform .2s,background .2s,color .2s,border-color .2s,box-shadow .2s}
 .btn:hover,.abtn:hover,.gcta:hover,.aenter:hover,.parts button:hover{transform:translateY(-3px)}
@@ -73,7 +80,6 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 <a class="gcta" href="/tvor">GENVORI.ai <span>↗</span></a>
 <button class="tg" id="mbtn" type="button" aria-expanded="false">Menu</button>
 </div></nav>
-<div class="fctl"><button class="tg" id="mus" type="button" aria-pressed="false"><i></i><span>Hudba</span></button><button class="tg" id="mot" type="button" aria-pressed="false"><span>Zastavit pohyb</span></button></div>
 <audio id="aud" src="hudba.mp3" loop preload="none"></audio>
 
 <style>
@@ -103,7 +109,7 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 <div class="bs"><a class="btn f pulse" href="https://www.instagram.com/truecrime.cz/reel/Dg11IdMta2y/">▶ Začni dílem 1 <span class="ar">↗</span></a><a class="btn l" href="https://www.instagram.com/truecrime.cz/reels/">Sleduj na Instagramu <span class="ar">↗</span></a><a class="btn" href="#navod">Tvoř vlastní AI video ✦</a></div>
 <div class="hb"><span class="px">01 / NÁLEZ</span><span class="px">POSOUVEJ A MĚŇ DĚJ ↓</span></div>
 </div>
-<div class="stage" data-scene="hero"><canvas></canvas><div class="msg">ZBÝVÁ 13 MINUT_</div></div>
+<div class="stage" data-scene="hero"><canvas></canvas><div class="msg">ZBÝVÁ 13 MINUT_</div><div class="fctl"><button class="tg" id="mus" type="button" aria-pressed="false"><i></i><span>Hudba</span></button><button class="tg" id="mot" type="button" aria-pressed="false"><span>Zastavit pohyb</span></button></div></div>
 </header>
 
 <style>
