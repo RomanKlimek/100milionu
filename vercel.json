@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/ig", "destination": "/?utm_source=instagram&utm_medium=bio", "permanent": false },
+    { "source": "/yt", "destination": "/?utm_source=youtube&utm_medium=popis", "permanent": false },
+    { "source": "/sp", "destination": "/?utm_source=spotify&utm_medium=podcast", "permanent": false },
+    { "source": "/tt", "destination": "/?utm_source=tiktok&utm_medium=bio", "permanent": false },
+    { "source": "/g", "destination": "/tvor?utm_source=instagram&utm_medium=genvori", "permanent": false }
+  ]
+}

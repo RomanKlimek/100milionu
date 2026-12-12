@@ -77,8 +77,8 @@ footer{border-top:1px solid var(--line);padding:28px 24px;color:var(--mute);font
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
 
 
-.hero2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,300px);gap:56px;align-items:center;padding:64px 0 56px;border-bottom:1px solid var(--line)}
-.hero2 h1{font-size:clamp(52px,8vw,118px)}
+.hero2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,260px);gap:56px;align-items:start;padding:28px 0 40px;border-bottom:1px solid var(--line)}
+.hero2 h1{font-size:clamp(48px,6.5vw,96px)}
 .sub{font-size:19px;color:var(--mute);max-width:620px;margin:22px 0 0;line-height:1.7}.sub b{color:var(--ink)}
 .ben{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:56px 0}
 .ben>div{border:1px solid var(--line);background:linear-gradient(180deg,#151b1d,#111618);padding:24px;position:relative;transition:transform .2s,border-color .2s}.ben>div:hover{transform:translateY(-3px);border-color:#3d5a3a}
@@ -105,6 +105,14 @@ details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointe
 .big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.big3>div{border:1px solid var(--line);padding:24px;background:#111618;transition:transform .2s,border-color .2s}.big3>div:hover{transform:translateY(-3px);border-color:#3d5a3a}.big3 .n{font:500 11px 'IBM Plex Mono',monospace;letter-spacing:.16em;color:var(--g)}.big3 h3{font:800 21px 'DM Sans',sans-serif;margin:10px 0 8px}.big3 p{margin:0;color:var(--mute)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.chips span{border:1px solid var(--line);padding:8px 12px;font:500 13px 'IBM Plex Mono',monospace;color:var(--ink);transition:border-color .2s,color .2s}.chips span:hover{border-color:var(--g);color:var(--g)}
 @media(max-width:900px){.big3{grid-template-columns:minmax(0,1fr)}}
+.qbuy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:28px;max-width:620px}
+.qb{display:flex;flex-direction:column;gap:4px;padding:18px 20px;border:2px solid var(--line);background:#111618;color:var(--ink);text-decoration:none;transition:transform .2s,border-color .2s,background .2s}
+.qb:hover{transform:translateY(-3px);border-color:var(--g)}
+.qb.best{border-color:var(--g);background:linear-gradient(180deg,#14200f,#111618);animation:pu 3.9s ease-in-out infinite}.qb.best:hover{animation:none}
+.ql{font:500 11px 'IBM Plex Mono',monospace;letter-spacing:.14em;color:var(--mute)}.qb.best .ql{color:var(--g)}
+.qb b{font:800 44px/1 'Barlow Condensed',sans-serif}.qb b small{font:500 14px 'DM Sans',sans-serif;color:var(--mute)}
+.qs{color:var(--mute);font-size:13px}.qc{margin-top:10px;font-weight:800;color:var(--g)}
+@media(max-width:600px){.qbuy{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -116,10 +124,15 @@ details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointe
 <p class="open"><span>●</span> AI STUDIO V ČEŠTINĚ · DOSTUPNÉ HNED</p>
 <h1 id="tt" aria-label="Z diváka tvůrcem.">Z diváka<em>tvůrcem.</em></h1>
 <p class="sub">Celý seriál <b>100 MILIONŮ</b> vzniká v AI – postavy, scény, pohyb i hlasy. Na <b>GENVORI</b> si uděláš vlastní: všechna AI na jednom místě, česky, jeden účet a jedny kredity. Cenu každého videa vidíš dřív, než ho vytvoříš.</p>
-<a class="btn" style="margin-top:28px" href="#cena">Chci tvořit <span>↓</span></a>
+<div class="qbuy">
+<a class="qb best" href="https://genvori.ai/pricing.html?utm_source=100milionu&amp;utm_medium=tvor&amp;utm_content=rocne_top" target="_blank" rel="noopener"><span class="ql">ROČNĚ · UŠETŘÍŠ 37 %</span><b>7,50 € <small>/ měsíc</small></b><span class="qs">platba 90 € jednou za rok</span><span class="qc">Předplatit ↗</span></a>
+<a class="qb" href="https://genvori.ai/pricing.html?utm_source=100milionu&amp;utm_medium=tvor&amp;utm_content=mesicne_top" target="_blank" rel="noopener"><span class="ql">MĚSÍČNĚ</span><b>12 € <small>/ měsíc</small></b><span class="qs">kdykoli zrušíš</span><span class="qc">Předplatit ↗</span></a>
+</div>
+<p class="fine" style="margin-top:10px">GENVORI PRO · 7 500 kreditů měsíčně · bez vodoznaku · platba na genvori.ai</p>
 </div>
 <div class="vwrap"><span class="vtag">● UKÁZKA · DÍL 1</span><video muted loop playsinline autoplay preload="metadata" poster="klip_d1.jpg"><source src="klip_d1.mp4" type="video/mp4"></video></div>
 </section>
+
 <section class="ben">
 <div><span class="n">01 / VŠECHNA AI NA JEDNOM MÍSTĚ</span><h3>Video, obrázky, hlas, hudba i 3D.</h3><p>Kling, Veo, Seedance, FLUX a další modely v jednom studiu. Z každého nápadu video.</p></div>
 <div><span class="n">02 / AI STŘIH A EDITOR</span><h3>Video z mobilu → hotový Reel.</h3><p>Střih, titulky a úpravy fotek jako ve Photoshopu – přímo v prohlížeči.</p></div>
@@ -135,19 +148,7 @@ details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointe
 </div>
 <div class="chips"><span>Tanec z fotky</span><span>Mluvící fotka</span><span>AI lipsync videa</span><span>Oprava staré fotky</span><span>Video s mazlíčkem</span><span>Profesní portrét</span><span>Avatar z fotky</span><span>Anime avatar</span><span>AI akční figurka</span><span>Produktové fotky</span><span>Video produktu</span><span>Oblečení na modelce</span><span>Výměna pozadí</span><span>Odstranění věci z fotky</span><span>Zvětšení videa do 4K</span><span>Automatické titulky</span><span>AI hudba a písnička na přání</span><span>Oddělení zpěvu od hudby</span><span>Náhled na YouTube</span><span>Plakát a leták</span><span>Nový pokoj</span><span>Obří produkt ve městě</span><span>Shorts Studio</span><span>Přesvícení scény</span></div>
 </section>
-<section id="cena">
-<div class="eyebrow">GENVORI PRO · VYBER SI</div>
-<h2 style="font-size:clamp(44px,6vw,88px);margin:16px 0 0">Tvoje další kapitola.</h2>
-<div class="plans">
-<div class="plan"><span class="lbl">MĚSÍČNĚ</span><div class="pr">12 € <small>/ měsíc</small></div><p class="fine">Platíš každý měsíc, kdykoli zrušíš.</p>
-<ul><li>7 500 kreditů každý měsíc</li><li>Obrázky, videa, hlas i hudba</li><li>Editor fotek v ceně</li><li>Bez vodoznaku, komerční použití</li><li>Přednostní podpora</li></ul>
-<a class="btn o" href="https://genvori.ai/pricing.html?utm_source=100milionu&amp;utm_medium=tvor&amp;utm_content=mesicne" target="_blank" rel="noopener">Předplatit měsíčně <span>↗</span></a></div>
-<div class="plan best"><span class="badge">UŠETŘÍŠ 37 %</span><span class="lbl">ROČNĚ · NEJVÝHODNĚJŠÍ</span><div class="pr">7,50 € <small>/ měsíc</small></div><p class="fine"><span class="old">12 €</span> · platba jednou ročně <b style="color:var(--ink)">90 €</b></p>
-<ul><li>7 500 kreditů každý měsíc</li><li>Obrázky, videa, hlas i hudba</li><li>Editor fotek v ceně</li><li>Bez vodoznaku, komerční použití</li><li>Přednostní podpora</li></ul>
-<a class="btn" href="https://genvori.ai/pricing.html?utm_source=100milionu&amp;utm_medium=tvor&amp;utm_content=rocne" target="_blank" rel="noopener">Předplatit na rok – 90 € <span>↗</span></a></div>
-</div>
-<p class="fine">Platba a aktivace probíhá na genvori.ai. Ceny včetně DPH podle ceníku GENVORI.</p>
-</section>
+
 <section class="cr">
 <div><div class="eyebrow">PROGRAM PRO TVŮRCE</div><h2>Tvoř.<em>A vydělávej.</em></h2><p class="sub">Zveřejňuj své AI reels s @genvori.ai: předplatné tě nemusí stát nic a můžeš vyhrát <b>100 €</b> každý měsíc.</p><a class="btn" style="margin-top:24px" href="https://genvori.ai/creators.html?utm_source=100milionu&amp;utm_medium=tvor&amp;utm_content=creators" target="_blank" rel="noopener">Přidat se k tvůrcům <span>↗</span></a></div>
 <ol>
