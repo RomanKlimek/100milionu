@@ -54,7 +54,7 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 <div id="prog"></div>
 <nav><div class="w">
 <a class="logo" href="#top"><canvas id="logoC" width="34" height="44"></canvas><b>100 MILIONŮ<i>– TY ROZHODNEŠ</i></b></a>
-<div class="nl" id="nl"><a href="#dily">Díly</a><a href="#tapety">Tapety</a><a href="#navod">Návod</a><a href="#archiv">Archiv</a><a href="#hra">Hra</a></div>
+<div class="nl" id="nl"><a href="#dily">Díly</a><a href="#komentare">Komentáře</a><a href="#tapety">Tapety</a><a href="#navod">Návod</a><a href="#archiv">Archiv</a><a href="#hra">Hra</a></div>
 <button class="tg" id="mus" type="button" aria-pressed="false"><i></i><span>Hudba</span></button>
 <button class="tg hide-s" id="mot" type="button" aria-pressed="false"><span>Zastavit pohyb</span></button>
 <button class="tg" id="mbtn" type="button" aria-expanded="false">Menu</button>
@@ -135,6 +135,31 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 .ep.next{justify-content:center;align-items:center;text-align:center;border-style:dashed;min-height:420px}
 .cc{display:flex;gap:10px}.cc button{width:48px;height:48px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
 </style>
+<style>
+#komentare{border-top:1px solid var(--line)}
+.kg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:28px}
+.kc{border:1px solid var(--line);background:linear-gradient(180deg,#151b1d,#111618);padding:22px;position:relative;display:flex;flex-direction:column;gap:10px}
+.kc::before{content:"";position:absolute;top:-1px;left:-1px;width:64px;height:4px;background:var(--g)}
+.kc .cat{font:700 12px "Space Mono",monospace;letter-spacing:.18em;color:var(--g);text-transform:uppercase}
+.kc q{font-size:19px;font-weight:700;line-height:1.4;quotes:"„" "“"}
+.kc a{color:var(--ink);font-weight:800;text-decoration:none;margin-top:auto}.kc a:hover{color:var(--g)}
+.kc small{font:12px "Space Mono",monospace;color:var(--mute)}
+.kstat{display:flex;flex-wrap:wrap;gap:28px;margin-top:22px;font:700 14px "Space Mono",monospace;color:var(--mute);letter-spacing:.08em}.kstat b{display:block;font:400 40px Anton,sans-serif;color:var(--ink);letter-spacing:0}
+</style>
+<section id="komentare" class="reveal"><div class="w">
+<div class="amono">NEJLEPŠÍ KOMENTÁŘE · DÍL 1</div>
+<h2 style="font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,4.6vw,68px);line-height:1.15;margin:16px 0 10px">Vaše komentáře.<span style="color:var(--g);display:block">Vybrali jsme.</span></h2>
+<p class="lead">U každého dílu vybíráme podle jiného měřítka. Stav k 12. 12. 2026, 21:20.</p>
+<div class="kstat"><div><b>124</b>KOMENTÁŘŮ</div><div><b>491</b>LAJKŮ</div><div><b>105 : 9</b>VRÁTIT : NECHAT</div></div>
+<div class="kg">
+<div class="kc"><span class="cat">🥇 Úplně první komentář</span><q>Vratit</q><small>12. 12. 2026 · 9:31 · vybrán do příběhu</small><a href="https://www.instagram.com/j_korinek_/" target="_blank" rel="noopener">@j_korinek_ ↗</a></div>
+<div class="kc"><span class="cat">❤️ Nejvíc lajků</span><q>Vratit</q><small>21 lajků</small><a href="https://www.instagram.com/_itz._paja_/" target="_blank" rel="noopener">@_itz._paja_ ↗</a></div>
+<div class="kc"><span class="cat">🧠 Nejchytřejší nápad</span><q>Všechno v něm prohledej, jestli tam není AirTag, a nech si ho</q><a href="https://www.instagram.com/simon___horal/" target="_blank" rel="noopener">@simon___horal ↗</a></div>
+<div class="kc"><span class="cat">🃏 Nejvychytralejší plán</span><q>Dát všechny peníze do prvního a ten druhý prázdný vrátit</q><a href="https://www.instagram.com/a3ri_834/" target="_blank" rel="noopener">@a3ri_834 ↗</a></div>
+<div class="kc"><span class="cat">📵 Nejparanoidnější</span><q>Vyhodit telefon, aby nikdo nevěděl, kde jsou</q><a href="https://www.instagram.com/igorfiser2/" target="_blank" rel="noopener">@igorfiser2 ↗</a></div>
+<div class="kc"><span class="cat">⚖️ Diplomat</span><q>Vrátit a nechat si jeden</q><a href="https://www.instagram.com/vojta_bartos_i_the_best/" target="_blank" rel="noopener">@vojta_bartos_i_the_best ↗</a></div>
+</div>
+</div></section>
 <section id="dily" class="reveal"><div class="w">
 <div class="dh"><div><div class="tag">PŘÍBĚH ZATÍM · 1. ŘADA</div><h2>Každá volba. Každá kapitola.</h2>
 <p class="lead">Začni nálezem a sleduj každý zvrat. Příběh se rozvíjí jedno rozhodnutí po druhém.</p></div>
