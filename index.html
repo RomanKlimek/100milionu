@@ -247,6 +247,8 @@ details p{color:var(--mute);margin:10px 0 0}
 .scspr{position:absolute;right:18px;bottom:0;width:98px;height:140px;background:url(walk.png) -588px 0/784px 140px no-repeat;image-rendering:pixelated;transform:scale(1.1);transform-origin:bottom right}
 .camlead{font-weight:800;font-size:clamp(20px,1.8vw,26px);line-height:1.35;margin:0 0 20px}
 .camp{font-size:clamp(16px,1.3vw,19px);line-height:1.7;color:#dfe4e2;margin:0 0 18px}.camp b{color:var(--ink)}
+.paths{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:8px}.pth{border:1px solid var(--line);padding:20px;background:#111618;display:flex;flex-direction:column;gap:8px}.pth.free{border-color:var(--g)}.pth b{font-size:19px}.pth p{margin:0 0 6px;color:#9aa5a8;font-size:15px}.pth p b{font-size:inherit;color:var(--ink)}.pth .btn{margin-top:auto;justify-content:center;text-align:center;font-size:15px}.ptag{align-self:flex-start;font:700 11px "IBM Plex Mono",monospace;letter-spacing:.14em;padding:4px 8px;background:var(--g);color:#0b1a0c}.ptag.y{background:var(--y);color:#111}
+@media(max-width:700px){.paths{grid-template-columns:minmax(0,1fr)}}
 .camsteps{display:grid;gap:22px;margin:30px 0}.camsteps>div{border-left:1px solid #2c5a2c;padding-left:24px}
 .camsteps span{font:500 12px "IBM Plex Mono",monospace;letter-spacing:.16em;color:var(--g)}.camsteps b{display:block;font-size:20px;margin:8px 0 6px}.camsteps p{margin:0;color:#9aa5a8}
 @media(max-width:900px){.cam{grid-template-columns:minmax(0,1fr)}.scspr{transform:scale(.85)}}
@@ -270,7 +272,7 @@ details p{color:var(--mute);margin:10px 0 0}
 <p class="cammono">JEDEN KOMENTÁŘ. TVOJE JMÉNO. TVŮJ MOMENT.</p>
 <div class="camarrow" aria-hidden="true"><svg viewBox="0 0 104 48" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 24h90M72 4l22 20-22 20"/></svg></div>
 <div class="scene">
-<div class="sct"><span>SCÉNA / TVŮJ MOMENT</span><span class="scl">● V PŘÍBĚHU</span></div>
+<div class="sct"><span>SCÉNA / TVŮJ MOMENT</span><span class="scl">● ZDARMA · V PŘÍBĚHU</span></div>
 <div class="scbox"><i class="c1"></i><i class="c2"></i>
 <div class="sctext"><span>NA OBRAZOVCE.</span><b>@TVOJE_JMENO</b><span>SOUČÁST PŘÍBĚHU.</span></div>
 <div class="scspr" aria-hidden="true"></div>
@@ -279,13 +281,16 @@ details p{color:var(--mute);margin:10px 0 0}
 <div class="camr">
 <p class="camlead">Nejen se dívej. Nech celé publikum vidět své jméno.</p>
 <p class="camp">Nejlepší komentáře zapíšeme přímo do scény – do telefonu, na zvonek, na SPZ auta nebo kamkoli, kam se příběh vydá. Uvidí to <b>tisíce diváků</b> na Instagramu, YouTube i TikToku.</p>
-<p class="camp">Je to <b>zdarma</b>. Stačí napsat dobrý komentář pod nejnovější díl.</p>
+<p class="camp">Dvě cesty: <b>zdarma</b> za dobrý komentář, nebo <b>s jistotou</b> jako bonus ke GENVORI PRO.</p>
 <div class="camsteps">
 <div><span>01 / NAPIŠ KOMENTÁŘ</span><b>Hlasuj A nebo B.</b><p>Napiš, co má hrdina udělat – a proč. Čím lepší nápad, tím větší šance.</p></div>
 <div><span>02 / VYBEREME NEJLEPŠÍ</span><b>Udělej z toho svůj moment.</b><p>Po uzavření hlasování vybereme komentáře, které nás nejvíc bavily – první, nejvtipnější, nejchytřejší.</p></div>
 <div><span>03 / OBJEVÍŠ SE V DÍLU</span><b>Staň se součástí příběhu.</b><p>Tvoje @jméno bude ve scéně a dostaneš vlastní spis v Archivu. Kde přesně, závisí na příběhu.</p></div>
 </div>
-<a class="btn f pulse" href="https://www.instagram.com/truecrime.cz/reels/" target="_blank" rel="noopener">Jdu komentovat ↗</a>
+<div class="paths">
+<div class="pth free"><span class="ptag">ZDARMA</span><b>Napiš komentář</b><p>Nejlepší komentáře vybíráme do dalšího dílu. Bez placení – ale bez záruky.</p><a class="btn f pulse" href="https://www.instagram.com/truecrime.cz/reels/" target="_blank" rel="noopener">Jdu komentovat ↗</a></div>
+<div class="pth sure"><span class="ptag y">S JISTOTOU · BONUS</span><b>Kup GENVORI PRO</b><p>Ke každému předplatnému PRO dostaneš jedno jisté <b>@jméno v některém z dalších dílů</b>. Po nákupu nám napiš na Instagram @truecrime.cz své @jméno a potvrzení platby.</p><a class="btn" href="/tvor">Chci jistotu – od 7,50 € →</a></div>
+</div>
 </div>
 </div></div></section>
 
