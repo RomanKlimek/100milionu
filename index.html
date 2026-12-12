@@ -205,9 +205,15 @@ details p{color:var(--mute);margin:10px 0 0}
 
 <style>
 #archiv{border-top:1px solid var(--line)}
-.ag{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start;margin-top:30px}
+.ag{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.45fr) minmax(0,1fr);gap:56px;align-items:start}
 .clip{border:3px solid #1f3a22;background:#000}.clip img{width:100%;display:block}
-.ag h3{font-size:clamp(36px,4.6vw,60px)}.ag h3 span{color:var(--g);display:block}
+.ag h3{font:400 clamp(44px,5vw,80px)/1.08 Anton,sans-serif;text-transform:uppercase;letter-spacing:-.01em;margin:20px 0 26px;color:#f3efe6}.ag h3 span{color:var(--g);display:block}
+.amono{font:700 15px "Space Mono",monospace;letter-spacing:.28em;color:var(--g);text-transform:uppercase}.amono.sm{font-size:12px;letter-spacing:.2em;margin-bottom:22px}
+.ag .lead{font-size:clamp(17px,1.5vw,21px);line-height:1.6}
+.clip{border:1px solid #2c5a2c;padding:0;margin-top:52px;box-shadow:0 0 0 1px #0a120a}
+.disc{color:var(--mute);font-size:15px;line-height:1.6;margin:18px 0 26px;max-width:560px}
+.abtn{display:inline-flex;align-items:center;gap:60px;background:var(--g);color:#0b1a0c;font:800 20px "Hanken Grotesk",sans-serif;padding:24px 34px;text-decoration:none;transition:filter .2s,transform .2s}.abtn:hover{filter:brightness(1.1);transform:translateY(-2px)}
+.parts button.off{border-color:#3a4a3a;color:var(--mute);cursor:default}
 .parts{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 16px}
 .parts button{min-height:72px;padding:10px 22px;border:2px solid var(--g);background:none;color:var(--ink);text-align:left;cursor:pointer;font:800 18px 'Hanken Grotesk',sans-serif}
 .parts button small{display:block;font:13px "Space Mono",monospace;letter-spacing:.08em;margin-top:6px;color:var(--mute)}
@@ -230,17 +236,16 @@ details p{color:var(--mute);margin:10px 0 0}
 @media(max-width:1000px){.ag{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="archiv" class="reveal"><div class="w">
-<div class="tag">ARCHIV SPISŮ · Z OPRAVDOVÝCH DÍLŮ</div>
 <div class="ag">
-<div class="clip"><img id="pimg" src="" alt="Archiv jmen" loading="lazy"></div>
-<div><h3>Skutečná jména.<span>V našem světě.</span></h3>
-<p class="lead">Podívej se, jak se diváci stávají součástí scény. Každé jméno, které se objevilo v dílu, má tady svůj spis.</p>
+<div class="clip"><img id="pimg" src="arch_d2.jpg" alt="Zápisník se jmény diváků" loading="lazy"></div>
+<div><div class="amono">Z OPRAVDOVÝCH DÍLŮ</div><h3>Skutečná jména.<span>V našem světě.</span></h3>
+<p class="lead">Podívej se, jak se diváci stávají součástí příběhu. Každé jméno, které se objeví v dílu, tu hned po vydání dostane svůj spis.</p>
 <div class="parts" id="parts"></div>
 <p class="pcap" id="pcap"></p>
-<a class="btn f" href="https://www.instagram.com/truecrime.cz/reels/" style="margin-top:14px">Jdu hlasovat ↗</a>
-<p style="color:var(--mute);font-size:14px;margin-top:14px">Zdarma: nejlepší komentáře se objeví v dalším dílu.</p>
+<p class="disc">Scény jsou smyšlené. Jména vybíráme z komentářů zdarma – nic se neplatí.</p>
+<a class="abtn" href="https://www.instagram.com/truecrime.cz/reel/Dg11IdMta2y/" target="_blank" rel="noopener">Napiš komentář <span>↗</span></a>
 </div>
-<div><div class="px" style="color:var(--g);margin-bottom:14px">SPISY / OTEVŘI SPIS</div><div class="dos" id="dos"></div></div>
+<div><div class="amono sm">VYBRANÉ SPISY / OTEVŘI SPIS</div><div class="dos" id="dos"></div></div>
 </div>
 </div></section>
 
@@ -396,13 +401,13 @@ const lb=$('#lb');$('#gal').addEventListener('click',e=>{const b=e.target.closes
 const cl=()=>lb.classList.remove('on');$('#lbx').addEventListener('click',cl);lb.addEventListener('click',e=>{if(e.target===lb)cl()});addEventListener('keydown',e=>{if(e.key==='Escape')cl()});
 // ---------- archive
 const FP='<svg class="fp" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 15V4h11M41 4h11v11M52 41v11H41M15 52H4V41" stroke-width="2.6"/><path d="M18 22a11 11 0 0 1 20 1"/><path d="M16 28a12 12 0 0 1 24 0c0 4-1 8-3 11"/><path d="M20 30a8 8 0 0 1 16-1c0 5-1 9-4 13"/><path d="M24 31a4 4 0 0 1 8 0c0 6-2 10-5 13"/><path d="M28 31c0 5-1 9-4 12"/><path d="M16 34c0 3 1 6 2 8"/><path d="M20 37c1 3 1 5 3 7"/><path d="M14 18a16 16 0 0 1 28 0"/></svg>';
-const PARTS=[];
+const PARTS=[{ep:2,img:'arch_d2.jpg',cap:'',live:false}];
 const files=[{h:'j_korinek_',ep:2,role:'Úplně první komentář seriálu (díl 1)',where:'',s:'u'}];
-const pEl=$('#parts');pEl.innerHTML=PARTS.map((p,i)=>`<button type="button" data-i="${i}" class="${i===PARTS.length-1?'on':''}">Díl ${p.ep}<small>${files.filter(f=>f.ep===p.ep).length} jméno</small></button>`).join('');
-function showPart(i){const p=PARTS[i];$('#pimg').src=p.img;$('#pcap').textContent=p.cap;$$('#parts button').forEach((b,k)=>b.classList.toggle('on',k===i))}
-pEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showPart(+b.dataset.i)});if(PARTS.length)showPart(PARTS.length-1);else{$('.clip').innerHTML='<div style="aspect-ratio:1;display:grid;place-items:center;text-align:center;padding:20px;color:var(--mute);font-family:Space Mono,monospace;letter-spacing:.15em">PRVNÍ JMÉNO<br>SE OBJEVÍ<br>ZÍTRA RÁNO_</div>';$('#pcap').textContent='Kde a v jakém dílu se jméno objevilo, zveřejníme hned po vydání.'}
+const nj=n=>n===1?'jméno':(n<5?'jména':'jmen');const pEl=$('#parts');pEl.innerHTML=PARTS.map((p,i)=>`<button type="button" data-i="${i}" class="${p.live?(i===PARTS.length-1?'on':''):'off'}">Díl ${p.ep}<small>${p.live?files.filter(f=>f.ep===p.ep).length+' '+nj(files.filter(f=>f.ep===p.ep).length):'vychází zítra'}</small></button>`).join('');
+function showPart(i){const p=PARTS[i];if(!p.live){$('#pcap').textContent='DÍL '+p.ep+' · Vychází zítra ráno. Kde se jméno objeví, uvidíš až v dílu.';return}$('#pimg').src=p.img;$('#pcap').textContent=p.cap;$$('#parts button').forEach((b,k)=>b.classList.toggle('on',k===i))}
+pEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showPart(+b.dataset.i)});if(PARTS.length)showPart(PARTS.length-1);
 const dEl=$('#dos');
-dEl.innerHTML=files.map((f,i)=>`<div class="dossier${i===0?' open':''}"><button type="button" aria-expanded="${i===0}"><span><small>SPIS 100-${String(i+1).padStart(4,'0')}</small><b></b></span>${FP}</button><div class="body"><p class="r"></p><p class="st3"></p><p class="w2"></p><a class="ig" target="_blank" rel="noopener"></a></div></div>`).join('')+`<div class="dossier empty">SPIS 100-${String(files.length+1).padStart(4,'0')} · volné místo – může být tvoje.</div>`;
+dEl.innerHTML=files.map((f,i)=>`<div class="dossier${i===0?' open':''}"><button type="button" aria-expanded="${i===0}"><span><small>SPIS 100M-${String(i+1).padStart(4,'0')}</small><b></b></span>${FP}</button><div class="body"><p class="r"></p><p class="st3"></p><p class="w2"></p><a class="ig" target="_blank" rel="noopener"></a></div></div>`).join('')+`<div class="dossier empty">SPIS 100M-${String(files.length+1).padStart(4,'0')} · volné místo – může být tvoje.</div>`;
 [...dEl.querySelectorAll('.dossier:not(.empty)')].forEach((el,i)=>{const f=files[i];el.querySelector('b').textContent='@'+f.h;el.querySelector('.r').textContent=f.role;el.querySelector('.st3').textContent=f.s==='f'?'V příběhu: díl '+f.ep:'Vybrán · brzy v příběhu';el.querySelector('.w2').textContent=f.where?'Najdeš ho v dílu '+f.ep+': '+f.where+'.':'Kde se objeví, uvidíš po vydání dílu '+f.ep+'.';const a=el.querySelector('.ig');a.href='https://www.instagram.com/'+encodeURIComponent(f.h)+'/';a.textContent='Zobrazit @'+f.h+' na Instagramu ↗';
  el.querySelector('button').addEventListener('click',()=>{const o=el.classList.toggle('open');el.querySelector('button').setAttribute('aria-expanded',o)})});
 }
