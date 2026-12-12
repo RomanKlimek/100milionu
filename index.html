@@ -49,6 +49,9 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 .nl{display:flex;gap:18px;flex:1;justify-content:center}
 .nl a{text-decoration:none;color:var(--mute);font-weight:600;font-size:14px;white-space:nowrap}.nl a:hover{color:var(--ink)}
 .tg{flex:none;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px 'DM Sans',sans-serif;cursor:pointer}
+.gcta{flex:none;display:inline-flex;align-items:center;gap:18px;min-height:40px;padding:0 16px;background:var(--g);color:#0b1a0c;font:800 14px "DM Sans",sans-serif;text-decoration:none;animation:epulse 3.9s ease-in-out infinite}.gcta:hover{filter:brightness(1.1)}
+.fctl{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;gap:8px}.fctl .tg{background:rgba(16,20,23,.92);backdrop-filter:blur(6px);font:500 12px "IBM Plex Mono",monospace;letter-spacing:.06em;min-height:36px}
+@media(max-width:600px){.logo b i{display:none}.hero h1 span{white-space:normal!important}.gcta{padding:0 10px;gap:8px;font-size:12px}.fctl{right:10px;bottom:10px}}
 .tg i{width:8px;height:8px;border-radius:50%;background:#556}.tg.on i{background:var(--g);box-shadow:0 0 8px var(--g)}
 #mbtn{display:none}
 @media(max-width:980px){.nl{display:none}.nl.open{display:flex;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:#0b0e10;border-bottom:1px solid var(--line)}.nl.open a{padding:14px 20px;border-top:1px solid var(--line)}#mbtn{display:flex}.hide-s{display:none}}
@@ -56,11 +59,11 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 <div id="prog"></div>
 <nav><div class="w">
 <a class="logo" href="#top"><canvas id="logoC" width="34" height="44"></canvas><b>100 MILIONŮ<i>– TY ROZHODNEŠ</i></b></a>
-<div class="nl" id="nl"><a href="#dily">Díly</a><a href="#komentare">Komentáře</a><a href="#tapety">Tapety</a><a href="#navod">Návod</a><a href="#archiv">Archiv</a><a href="#hra">Hra</a></div>
-<button class="tg" id="mus" type="button" aria-pressed="false"><i></i><span>Hudba</span></button>
-<button class="tg hide-s" id="mot" type="button" aria-pressed="false"><span>Zastavit pohyb</span></button>
+<div class="nl" id="nl"><a href="#dily">Díly</a><a href="#komentare">Komentáře</a><a href="#tapety">Tapety</a><a href="#navod">Tvoř AI</a><a href="#archiv">Archiv</a><a href="#hra">Hra</a></div>
+<a class="gcta" href="https://genvori.ai/?utm_source=100milionu&utm_medium=web&utm_content=nav" target="_blank" rel="noopener">GENVORI.ai <span>↗</span></a>
 <button class="tg" id="mbtn" type="button" aria-expanded="false">Menu</button>
 </div></nav>
+<div class="fctl"><button class="tg" id="mus" type="button" aria-pressed="false"><i></i><span>Hudba</span></button><button class="tg" id="mot" type="button" aria-pressed="false"><span>Zastavit pohyb</span></button></div>
 <audio id="aud" src="hudba.mp3" loop preload="none"></audio>
 
 <style>
@@ -87,7 +90,7 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 <div class="kick"><b>KAŽDÁ VOLBA MÁ SVÉ NÁSLEDKY.</b><span>Smyšlený příběh. Nečekané zvraty.</span></div>
 <h1>Našel jsi <span>100 milionů.</span><br>Co <em>uděláš</em>?</h1>
 <p>Smyšlené příběhy. Těžká rozhodnutí. Každý díl končí volbou a tvůj hlas v komentářích rozhodne, jak bude příběh pokračovat.</p>
-<div class="bs"><a class="btn f pulse" href="https://www.instagram.com/truecrime.cz/reel/Dg11IdMta2y/">▶ Začni dílem 1 <span class="ar">↗</span></a><a class="btn l" href="https://www.instagram.com/truecrime.cz/reels/">Sleduj na Instagramu <span class="ar">↗</span></a><a class="btn" href="#hra">Hra – připravujeme</a></div>
+<div class="bs"><a class="btn f pulse" href="https://www.instagram.com/truecrime.cz/reel/Dg11IdMta2y/">▶ Začni dílem 1 <span class="ar">↗</span></a><a class="btn l" href="https://www.instagram.com/truecrime.cz/reels/">Sleduj na Instagramu <span class="ar">↗</span></a><a class="btn" href="#navod">Tvoř vlastní AI video ✦</a></div>
 <div class="hb"><span class="px">01 / NÁLEZ</span><span class="px">POSOUVEJ A MĚŇ DĚJ ↓</span></div>
 </div>
 <div class="stage" data-scene="hero"><canvas></canvas><div class="msg">ZBÝVÁ 13 MINUT_</div></div>
@@ -181,7 +184,7 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
 .facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:22px 0}
 .facts div{border:1px solid var(--line);padding:12px 14px;background:var(--card);font-weight:600;font-size:14px}
-.price{font-family:"Barlow Condensed",Impact,sans-serif;font-size:48px;color:var(--y);line-height:1}.price small{display:block;font-family:"DM Sans";font-size:13px;color:var(--mute);font-weight:600;margin-top:6px}
+.price{font-family:"Barlow Condensed",Impact,sans-serif;font-size:48px;color:var(--y);line-height:1}.price small{display:block;font-family:"DM Sans",sans-serif;font-size:13px;color:var(--mute);font-weight:600;margin-top:6px}
 .gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
 .gal button{flex:0 0 min(170px,42vw);scroll-snap-align:start;padding:0;border:1px solid var(--line);background:none;cursor:zoom-in}
 .gal img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block}
@@ -306,6 +309,8 @@ details p{color:var(--mute);margin:10px 0 0}
 
 <style>
 #navod{border-top:1px solid var(--line)}
+.gsteps{display:grid;gap:14px;margin:24px 0}.gsteps>div{border-left:3px solid var(--g);padding:4px 0 4px 16px}.gn{display:block;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.16em;color:var(--g);margin-bottom:6px}.gsteps b{font-size:18px}.gsteps p{margin:4px 0 0;color:var(--mute)}
+.glink{display:inline-block;margin-top:14px;color:var(--g);font-weight:700;text-underline-offset:4px}
 .pb{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}
 .ul{list-style:none;padding:0;margin:20px 0;display:grid;gap:10px}.ul li{padding-left:28px;position:relative}.ul li::before{content:"✔";position:absolute;left:0;color:var(--g);font-weight:800}
 .pc{border:2px solid var(--g);background:var(--card);padding:26px;align-self:start}
@@ -313,13 +318,20 @@ details p{color:var(--mute);margin:10px 0 0}
 @media(max-width:860px){.pb{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="navod" class="reveal"><div class="w pb">
-<div><div class="tag">ZA OPONOU · NÁVOD V ČEŠTINĚ</div><h2>Sleduj příběhy. Nauč se postup. Tvoř vlastní.</h2>
-<p class="lead">Kompletní postup, jak vzniká tenhle seriál – od prvního nápadu až po hotové video. Pro začátečníky, s hotovými zadáními, příklady a kontrolními seznamy.</p>
-<ul class="ul"><li>Jak vymyslet příběh, který končí volbou</li><li>Postavy, které vypadají v každé scéně stejně</li><li>Hlasy vypravěče a postav</li><li>Titulky, karty, hudba a zvuky bez problémů s autorskými právy</li><li>Střih a vydání na YouTube, Instagram a TikTok</li></ul>
-<div class="prev"><figure><img src="p1.jpg" alt="Scéna z dílu 1" loading="lazy"><figcaption>Od nápadu ke scéně</figcaption></figure><figure><img src="p2.jpg" alt="Scéna z dílu 1" loading="lazy"><figcaption>Stejná postava v každém záběru</figcaption></figure><figure><img src="w5.jpg" alt="Scéna z dílu 1" loading="lazy"><figcaption>Napětí, světlo a atmosféra</figcaption></figure></div>
+<div><div class="tag">02 / ZA OPONOU · GENVORI</div><h2>Sleduj příběhy. Pochop postup. Tvoř vlastní.</h2>
+<p class="lead">Celý seriál 100 MILIONŮ vzniká v AI – postavy, scény, pohyb i hlasy. Totéž si teď můžeš udělat sám na <b>GENVORI</b>: česky, všechna AI na jednom místě, jeden účet a jedny kredity. Cenu každého videa vidíš ještě předtím, než ho vytvoříš.</p>
+<div class="gsteps">
+<div><span class="gn">01 / VŠECHNA AI NA JEDNOM MÍSTĚ</span><b>Video, obrázky, hlas, hudba i 3D.</b><p>Kling, Veo, Seedance, FLUX a další modely v jednom studiu. Z každého nápadu video.</p></div>
+<div><span class="gn">02 / AI STŘIH A EDITOR</span><b>Video z mobilu → hotový Reel.</b><p>Střih, titulky a úpravy fotek jako ve Photoshopu, přímo v prohlížeči.</p></div>
+<div><span class="gn">03 / PROGRAM PRO TVŮRCE</span><b>Tvoř a vydělávej.</b><p>4 reels za měsíc s @genvori.ai a PRO máš zdarma. Nejlepší tvůrce měsíce dostane 100 €.</p></div>
 </div>
-<div class="pc"><div class="tag">NÁVOD · STANDARD</div><div class="price">PŘIPRAVUJEME<small>Bonus k návodu: tvoje jméno v jednom z dalších dílů</small></div>
-<div style="margin-top:20px"><details><summary>Co dostanu a kdy?</summary><p>Návod v PDF ke stažení hned po nákupu. Jméno v dílu a přístup ke hře přijdou zvlášť.</p></details><details><summary>Je to pro začátečníky?</summary><p>Ano. Postup jde krok za krokem a nepotřebuješ žádné zkušenosti.</p></details><details><summary>Kdy bude hra?</summary><p>Hra je ve vývoji. Datum spuštění oznámíme na Instagramu.</p></details></div></div>
+<div class="prev"><figure><img src="p1.jpg" alt="Scéna z dílu 1" loading="lazy"><figcaption>01 Od nápadu ke scéně</figcaption></figure><figure><img src="p2.jpg" alt="Scéna z dílu 1" loading="lazy"><figcaption>02 Stejná postava v každém záběru</figcaption></figure><figure><img src="w5.jpg" alt="Scéna z dílu 1" loading="lazy"><figcaption>03 Napětí, světlo a atmosféra</figcaption></figure></div>
+</div>
+<div class="pc"><div class="tag">GENVORI · AI STUDIO</div><div class="price">ZAČNI ZDARMA<small>Účet zdarma + obrázky na vyzkoušení po registraci</small></div>
+<a class="btn f pulse" style="margin-top:18px;width:100%;justify-content:space-between" href="https://genvori.ai/studio.html?utm_source=100milionu&utm_medium=web&utm_content=studio" target="_blank" rel="noopener">Otevřít studio GENVORI <span class="ar">↗</span></a>
+<a class="btn" style="margin-top:10px;width:100%;justify-content:space-between" href="https://genvori.ai/creators.html?utm_source=100milionu&utm_medium=web&utm_content=creators" target="_blank" rel="noopener">Přidat se k tvůrcům <span class="ar">↗</span></a>
+<a class="glink" href="https://genvori.ai/pricing.html?utm_source=100milionu&utm_medium=web&utm_content=cenik" target="_blank" rel="noopener">Ceník kreditů a PRO ↗</a>
+<div style="margin-top:20px"><details><summary>Co je GENVORI?</summary><p>České AI studio. Na jednom místě tvoříš obrázky, videa, hlas, hudbu i 3D z mnoha AI modelů. Jeden účet, jedny kredity, cena vždy předem.</p></details><details><summary>Je to pro začátečníky?</summary><p>Ano. Hotové nástroje na jedno kliknutí – vytvořit influencera, AI střih, editor. Kdo AI rozumí, vybere si konkrétní model sám.</p></details><details><summary>Jak funguje program pro tvůrce?</summary><p>Přihlásíš se přes formulář na genvori.ai. Když za měsíc zveřejníš 4 reels vytvořené na GENVORI jako společný příspěvek s @genvori.ai, PRO máš zdarma. Jeden tvůrce měsíce dostane 100 €. Podmínky najdeš na webu GENVORI.</p></details><details><summary>Dostanu se taky do seriálu?</summary><p>Jména do příběhu vybíráme z komentářů – zdarma, nic se neplatí. Stačí psát pod díly.</p></details></div></div>
 </div></section>
 
 <style>
@@ -360,7 +372,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}foo
 <p class="lead">Kurýr, auto, telefon, zásilka, město – v příběhu je spousta míst, kde může přirozeně zaznít vaše značka. Spolupráci domluvíme individuálně, zvlášť od jmen diváků.</p></div>
 <div class="vbox"><p style="margin:0 0 14px">Napište nám zprávu na Instagram:</p><a class="btn f" href="https://www.instagram.com/truecrime.cz/">@truecrime.cz ↗</a></div>
 </div></section>
-<footer><div class="w"><span>© 2026 100 MILIONŮ · Tajné spisy – True Crime &amp; Scam CZ</span><nav><a href="#archiv">Archiv</a><a href="#tapety">Tapety</a><a href="#navod">Návod</a><a href="#firmy">Spolupráce</a><a href="#top">Nahoru ↑</a></nav><span>Smyšlený příběh. Postavy a místa jsou vymyšlené.</span></div></footer>
+<footer><div class="w"><span>© 2026 100 MILIONŮ · Tajné spisy – True Crime &amp; Scam CZ</span><nav><a href="#archiv">Archiv</a><a href="#tapety">Tapety</a><a href="#navod">Tvoř AI</a><a href="#firmy">Spolupráce</a><a href="#top">Nahoru ↑</a></nav><span>Smyšlený příběh. Postavy a místa jsou vymyšlené.</span></div></footer>
 
 <script>
 {
