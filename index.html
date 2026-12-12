@@ -49,9 +49,19 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 .nl{display:flex;gap:18px;flex:1;justify-content:center}
 .nl a{text-decoration:none;color:var(--mute);font-weight:600;font-size:14px;white-space:nowrap}.nl a:hover{color:var(--ink)}
 .tg{flex:none;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px 'DM Sans',sans-serif;cursor:pointer}
-.gcta{flex:none;display:inline-flex;align-items:center;gap:18px;min-height:40px;padding:0 16px;background:var(--g);color:#0b1a0c;font:800 14px "DM Sans",sans-serif;text-decoration:none;animation:epulse 3.9s ease-in-out infinite}.gcta:hover{filter:brightness(1.1)}
+.gcta{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:40px;padding:0 18px;line-height:1;background:var(--g);color:#0b1a0c;font:800 14px "DM Sans",sans-serif;text-decoration:none;animation:epulse 3.9s ease-in-out infinite}.gcta:hover{filter:brightness(1.1)}
 .fctl{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;gap:8px}.fctl .tg{background:rgba(16,20,23,.92);backdrop-filter:blur(6px);font:500 12px "IBM Plex Mono",monospace;letter-spacing:.06em;min-height:36px}
 @media(max-width:600px){.logo b i{display:none}.hero h1 span{white-space:normal!important}.gcta{padding:0 10px;gap:8px;font-size:12px}.fctl{right:10px;bottom:10px}}
+.trans{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 26px;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.18em;color:#7d8a8e;margin-bottom:22px}.trans .tb{color:var(--g)}.trans i{font-style:normal;animation:tblink 1s steps(1) infinite}
+.btn,.abtn,.gcta,.aenter,.kc,.dossier,.parts button,.ep{transition:transform .2s,background .2s,color .2s,border-color .2s,box-shadow .2s}
+.btn:hover,.abtn:hover,.gcta:hover,.aenter:hover,.parts button:hover{transform:translateY(-3px)}
+.btn:active,.abtn:active,.gcta:active,.aenter:active{transform:translateY(0)}
+.pulse:hover,.gcta:hover,.aenter:hover{animation:none}
+.btn:not(.f):not(.l):hover{background:var(--g);color:#0b1a0c;border-color:var(--g)}
+.btn.l:hover{background:#fff}
+.parts button:not(.off):not(.on):hover{background:var(--g);color:#0b1a0c}.parts button:not(.off):hover small{color:#0b1a0c}
+.kc:hover,.dossier:hover{transform:translateY(-3px);border-color:#3d5a3a}
+.nl a{transition:color .2s}.nl a:hover{color:var(--g)}
 .tg i{width:8px;height:8px;border-radius:50%;background:#556}.tg.on i{background:var(--g);box-shadow:0 0 8px var(--g)}
 #mbtn{display:none}
 @media(max-width:980px){.nl{display:none}.nl.open{display:flex;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:#0b0e10;border-bottom:1px solid var(--line)}.nl.open a{padding:14px 20px;border-top:1px solid var(--line)}#mbtn{display:flex}.hide-s{display:none}}
@@ -113,7 +123,7 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 @media(max-width:860px){.vg{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="hlas" class="reveal"><div class="w vg">
-<div><div class="tag">DÍL 1 · HLASOVÁNÍ</div>
+<div><div class="tag">01 / SLEDUJ PŘÍBĚHY · DIVÁCI MĚNÍ DĚJ</div>
 <h2>Vrátíš je,<br><span style="color:var(--g)">nebo si je necháš?</span></h2>
 <p class="lead">Našel jsi 100 milionů. Pak ti někdo napíše kvůli kufrům a do půlnoci zbývá 13 minut. Co zvolí většina, to se stane ve 2. dílu (13. 12.).</p>
 <div class="chs">
@@ -278,7 +288,7 @@ details p{color:var(--mute);margin:10px 0 0}
 .aenter:hover{background:var(--g);color:#0b1a0c}
 @keyframes epulse{0%,40%,100%{box-shadow:0 0 0 0 rgba(168,255,62,0);transform:scale(1)}18%{box-shadow:0 0 0 5px rgba(168,255,62,.08),0 0 24px rgba(168,255,62,.25);transform:scale(1.025)}}
 .pulse{animation:epulse 3.9s ease-in-out infinite}
-.dos.decode>.dossier{animation:fdecode .65s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--o,0)*.13s);overflow:hidden}
+.dos.decode>.dossier{animation:fdecode .65s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--o,0)*.13s);overflow:hidden}
 .dos.decode>.dossier::after{content:"01 ▌ 10 / 001 ▌ 01";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#111c20f5,#163521ed);color:var(--g);font:11px monospace;letter-spacing:.3em;animation:cscan .9s ease-out both;animation-delay:calc(var(--o,0)*.13s);pointer-events:none}
 @keyframes fdecode{0%{opacity:0;transform:translateY(-12px);clip-path:inset(0 0 100% 0)}45%{opacity:1;clip-path:inset(0)}100%{opacity:1;transform:none}}
 @keyframes cscan{0%,25%{opacity:1;clip-path:inset(0)}100%{opacity:0;clip-path:inset(100% 0 0)}}
@@ -343,7 +353,7 @@ details p{color:var(--mute);margin:10px 0 0}
 .blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
 </style>
 <section id="hra" class="reveal"><div class="w">
-<div class="tag">SVĚT SE ROZŠIŘUJE</div><h2>Příběh nekončí videem.</h2>
+<div class="tag">03 / SVĚT SE ROZŠIŘUJE · VE VÝVOJI</div><h2>Příběh nekončí videem.</h2>
 <p class="lead">Pixelový svět. Známé tváře. Další volby. Chystáme retro hru podle seriálu – s volbami, které rozhodnou o konci.</p>
 <div class="gw"><div class="hud">100 MILIONŮ · SCÉNA_001<br>&gt; NAČÍTÁ SE DALŠÍ KAPITOLA<span class="blink">_</span><br><span>ŽÁDNÝ CÍL NENÍ BEZ VOLBY.</span></div><div class="stage" data-scene="game"><canvas></canvas></div></div>
 <div class="bs" style="margin-top:20px"><span class="price">PŘIPRAVUJEME</span><span class="px" style="align-self:center">HRA JE VE VÝVOJI · DATUM SPUŠTĚNÍ OZNÁMÍME</span></div>
@@ -355,7 +365,7 @@ details p{color:var(--mute);margin:10px 0 0}
 .close .stage{height:200px;margin:30px auto 0;max-width:640px;border:0;background:none}
 </style>
 <section class="inside reveal" id="sledovat"><div class="w">
-<p class="px" style="color:var(--g)">● NOVÁ KAPITOLA NALEZENA_</p>
+<div class="trans"><span>100 MILIONŮ / PŘÍCHOZÍ ZPRÁVA</span><span class="tb">● NOVÁ KAPITOLA NALEZENA<i>_</i></span><span>DÍLY · HLASOVÁNÍ · HRA · NOVINKY</span><span>[ DALŠÍ TAH: TVŮJ ]</span></div>
 <h2>Jsi uvnitř.</h2>
 <p class="lead" style="margin:16px auto">Nové díly, výsledky hlasování a novinky o hře. Sleduj příběh mimo feed:</p>
 <div class="bs"><a class="btn f" href="https://www.instagram.com/truecrime.cz/">Instagram ↗</a><a class="btn" href="https://www.youtube.com/@tajnespisytruecrimecz">YouTube ↗</a><a class="btn" href="https://open.spotify.com/show/45GUIQk2bQNPtRgUGMGAJQ">Spotify ↗</a><a class="btn" href="https://podcasts.apple.com/podcast/id6839392396">Apple Podcasts ↗</a></div>
