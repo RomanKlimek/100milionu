@@ -34,7 +34,7 @@ h2{letter-spacing:.005em}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
-<style>.hero h1 span.tc{opacity:0;color:inherit;text-shadow:inherit}.hero h1 span.tc.on{opacity:1}.hero h1 span.tcur{font-size:.6em;vertical-align:.12em;color:var(--g);animation:tblink 1s steps(1) infinite;margin-left:.05em;font-weight:400}@keyframes tblink{50%{opacity:0}}</style>
+<style>.hero h1 span.tc{opacity:0;color:inherit;text-shadow:inherit}.hero h1 span.tc.on{opacity:1}.hero h1 span.tcur{display:inline-block;width:.07em;height:.82em;background:var(--g);color:transparent;margin-left:.08em;vertical-align:-.02em;font-size:1em;animation:tblink 1s steps(1) infinite;overflow:hidden}@keyframes tblink{50%{opacity:0}}</style>
 </head>
 <body>
 
@@ -95,7 +95,7 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 <style>
 #hlas{background:var(--bg2);border-top:1px solid var(--line);transition:background .5s}
 #hlas.ch-a{background:#13211a}#hlas.ch-b{background:#211a13}
-.vg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.vg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:stretch}.vg>div:last-child{display:flex;flex-direction:column}.vg>div:last-child>.vbox{flex:1;display:flex;flex-direction:column;justify-content:center}
 .vbox{background:var(--card);border:1px solid var(--line);padding:26px}
 .vbox .h{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:700;color:var(--mute);margin-bottom:16px}.vbox .h em{color:var(--g);font-style:normal}
 .vr{margin:14px 0}.vr .n{display:flex;justify-content:space-between;font-family:"Barlow Condensed",Impact,sans-serif;font-size:30px}
@@ -116,7 +116,6 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 <a class="ch a" data-choice="a" data-ep href="https://www.instagram.com/truecrime.cz/reel/Dg11IdMta2y/"><span class="k">A</span><b>VRÁTIT</b><span>Odvez jeden kufr na adresu.</span></a>
 <a class="ch b" data-choice="b" data-ep href="https://www.instagram.com/truecrime.cz/reel/Dg11IdMta2y/"><span class="k">B</span><b>NECHAT</b><span>Nech si oba kufry.</span></a>
 </div>
-<p class="px" style="margin-top:16px;line-height:1.9">NAPIŠ DO KOMENTÁŘŮ U DÍLU 1<br><span style="color:var(--y)">DÍL 2 VYCHÁZÍ 13. 12.</span></p>
 </div>
 <div>
 <div class="vbox"><div class="h"><span>ŽIVĚ Z KOMENTÁŘŮ · DÍL 1</span><em id="vst">HLASOVÁNÍ PROBÍHÁ</em></div>
@@ -124,7 +123,8 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 <div class="vr"><div class="n"><span>B · NECHAT</span><span id="pb"></span></div><div class="bar"><i id="bb" style="background:var(--y)"></i></div></div>
 <p id="vnote" style="color:var(--mute);font-size:13px;margin:18px 0 0"></p></div>
 </div>
-</div></section>
+</div>
+<div class="w"><p class="px" style="margin:18px 0 0;line-height:1.9">NAPIŠ DO KOMENTÁŘŮ U DÍLU 1 · <span style="color:var(--y)">DÍL 2 VYCHÁZÍ 13. 12.</span></p></section>
 
 <style>
 #dily{border-top:1px solid var(--line)}
@@ -467,6 +467,6 @@ dEl.innerHTML=files.map((f,i)=>`<div class="dossier${i===0?' open':''}" style="-
 }
 </script>
 <script>document.addEventListener('click',e=>{const a=e.target.closest('a[href^="http"]');if(!a)return;try{const h=new URL(a.href).hostname.replace('www.','');window.va('event',{name:'Odkaz ven',data:{kam:h,text:(a.textContent||'').trim().slice(0,40)}})}catch(_){}});</script>
-<script>(function(){const h=document.querySelector('.hero h1');if(!h||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const chars=[];const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();[...c.textContent].forEach(ch=>{const sp=document.createElement('span');sp.textContent=ch;sp.className='tc';f.appendChild(sp);chars.push(sp)});c.replaceWith(f)}else walk(c)})};walk(h);const cur=document.createElement('span');cur.className='tcur';cur.textContent='▌';h.appendChild(cur);let i=0;const t=setInterval(()=>{if(i<chars.length){chars[i].classList.add('on');chars[i].after(cur);i++}else clearInterval(t)},45)})();</script>
+<script>(function(){const h=document.querySelector('.hero h1');if(!h||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const chars=[];const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();[...c.textContent].forEach(ch=>{const sp=document.createElement('span');sp.textContent=ch;sp.className='tc';f.appendChild(sp);chars.push(sp)});c.replaceWith(f)}else walk(c)})};walk(h);const cur=document.createElement('span');cur.className='tcur';h.appendChild(cur);let i=0;const t=setInterval(()=>{if(i<chars.length){chars[i].classList.add('on');chars[i].after(cur);i++}else clearInterval(t)},45)})();</script>
 </body>
 </html>

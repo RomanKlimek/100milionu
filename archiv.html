@@ -26,7 +26,7 @@ h1,h2{font-family:'Barlow Condensed',Impact,sans-serif;font-weight:800;text-tran
 .mast{padding:64px 0 40px}
 .open{font:500 12px 'IBM Plex Mono',monospace;letter-spacing:.16em;color:var(--mute);margin:18px 0}.open span{color:var(--g);animation:bl 1.4s steps(1) infinite}
 h1{font-size:clamp(56px,9vw,132px)}h1 em{font-style:normal;color:var(--g);display:block}
-.cur{color:var(--g);animation:bl 1s steps(1) infinite;font-weight:400;font-size:.55em;vertical-align:.15em;margin-left:.05em}
+.cur{display:inline-block;width:.07em;height:.82em;background:var(--g);color:transparent;margin-left:.08em;vertical-align:-.02em;animation:bl 1s steps(1) infinite;overflow:hidden}
 @keyframes bl{50%{opacity:0}}
 .lead{font-weight:800;font-size:22px;line-height:1.45;margin:28px 0 10px}
 .intro{color:var(--mute);max-width:640px}
@@ -142,7 +142,7 @@ document.querySelector('.filters').addEventListener('click',e=>{const b=e.target
 $('#q').addEventListener('input',e=>{Q=e.target.value.toLowerCase().replace('@','').trim();render()});
 render();
 // typing title
-(function(){const h=$('#tt');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const ch=[];const walk=n=>[...n.childNodes].forEach(c=>{if(c.nodeType===3){const fr=document.createDocumentFragment();[...c.textContent].forEach(x=>{const s=document.createElement('span');s.textContent=x;s.style.opacity=0;fr.appendChild(s);ch.push(s)});c.replaceWith(fr)}else walk(c)});walk(h);const cur=document.createElement('span');cur.className='cur';cur.textContent='▌';h.appendChild(cur);let i=0;const t=setInterval(()=>{if(i<ch.length){ch[i].style.opacity=1;ch[i].after(cur);i++}else clearInterval(t)},60)})();
+(function(){const h=$('#tt');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const ch=[];const walk=n=>[...n.childNodes].forEach(c=>{if(c.nodeType===3){const fr=document.createDocumentFragment();[...c.textContent].forEach(x=>{const s=document.createElement('span');s.textContent=x;s.style.opacity=0;fr.appendChild(s);ch.push(s)});c.replaceWith(fr)}else walk(c)});walk(h);const cur=document.createElement('span');cur.className='cur';h.appendChild(cur);let i=0;const t=setInterval(()=>{if(i<ch.length){ch[i].style.opacity=1;ch[i].after(cur);i++}else clearInterval(t)},60)})();
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="http"]');if(!a)return;try{window.va('event',{name:'Odkaz ven',data:{kam:new URL(a.href).hostname.replace('www.',''),text:(a.textContent||'').trim().slice(0,40)}})}catch(_){}});
 </script>
 </body>
