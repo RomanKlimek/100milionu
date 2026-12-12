@@ -101,6 +101,10 @@ footer{border-top:1px solid var(--line);padding:28px 24px;color:var(--mute);font
 .faq{padding:56px 0;border-top:1px solid var(--line)}.faq h2{font-size:clamp(40px,5vw,72px);margin:16px 0 24px}
 details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointer;font-weight:800;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}summary::after{content:"+";color:var(--g);font-size:22px}details[open] summary::after{content:"–"}details p{color:var(--mute);margin:12px 0 0;max-width:80ch}
 @media(max-width:900px){.hero2,.cr{grid-template-columns:minmax(0,1fr)}.hero2 .vwrap{max-width:280px}.ben,.plans{grid-template-columns:minmax(0,1fr)}}
+.tools2{padding:56px 0;border-top:1px solid var(--line)}
+.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.big3>div{border:1px solid var(--line);padding:24px;background:#111618;transition:transform .2s,border-color .2s}.big3>div:hover{transform:translateY(-3px);border-color:#3d5a3a}.big3 .n{font:500 11px 'IBM Plex Mono',monospace;letter-spacing:.16em;color:var(--g)}.big3 h3{font:800 21px 'DM Sans',sans-serif;margin:10px 0 8px}.big3 p{margin:0;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.chips span{border:1px solid var(--line);padding:8px 12px;font:500 13px 'IBM Plex Mono',monospace;color:var(--ink);transition:border-color .2s,color .2s}.chips span:hover{border-color:var(--g);color:var(--g)}
+@media(max-width:900px){.big3{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -119,7 +123,17 @@ details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointe
 <section class="ben">
 <div><span class="n">01 / VŠECHNA AI NA JEDNOM MÍSTĚ</span><h3>Video, obrázky, hlas, hudba i 3D.</h3><p>Kling, Veo, Seedance, FLUX a další modely v jednom studiu. Z každého nápadu video.</p></div>
 <div><span class="n">02 / AI STŘIH A EDITOR</span><h3>Video z mobilu → hotový Reel.</h3><p>Střih, titulky a úpravy fotek jako ve Photoshopu – přímo v prohlížeči.</p></div>
-<div><span class="n">03 / BEZ ZBYTEČNÝCH STAROSTÍ</span><h3>Bez vodoznaku. I pro firmy.</h3><p>Výsledky můžeš použít komerčně. Nevyužité kredity se ti přenáší do dalšího měsíce.</p></div>
+<div><span class="n">03 / BEZ RIZIKA</span><h3>Nepovedené generování vracíme.</h3><p>Cena vždy předem. Bez vodoznaku, s komerčním použitím a nevyužité kredity se přenáší.</p></div>
+</section>
+<section class="tools2">
+<div class="eyebrow">CO VŠECHNO VYTVOŘÍŠ</div>
+<h2 style="font-size:clamp(40px,5vw,72px);margin:16px 0 24px">Přes 1 000 AI modelů.<em style="font-style:normal;color:var(--g);display:block">Desítky nástrojů na klik.</em></h2>
+<div class="big3">
+<div><span class="n">AI INFLUENCER</span><h3>Vlastní postava se stejnou tváří.</h3><p>Vybereš typ (Průměr, Odvážný, Extrémní, Kočka, Robot, Anime) a postava má stejnou tvář na fotkách, v mluvícím videu i v tanci – přesně jako náš kurýr v každém dílu.</p></div>
+<div><span class="n">AI STŘIH</span><h3>Z videí z mobilu hotový Reel.</h3><p>AI vystřihne pauzy a „ehm“, přidá titulky ve stylu TikToku, hudbu do rytmu a formát 9:16. Umí i dabing a překlad.</p></div>
+<div><span class="n">GENVORI EDITOR</span><h3>Jako Photoshop, ale česky.</h3><p>Ořez, text, logo, retuš a vrstvy přímo v prohlížeči, bez instalace. V předplatném PRO je v ceně.</p></div>
+</div>
+<div class="chips"><span>Tanec z fotky</span><span>Mluvící fotka</span><span>AI lipsync videa</span><span>Oprava staré fotky</span><span>Video s mazlíčkem</span><span>Profesní portrét</span><span>Avatar z fotky</span><span>Anime avatar</span><span>AI akční figurka</span><span>Produktové fotky</span><span>Video produktu</span><span>Oblečení na modelce</span><span>Výměna pozadí</span><span>Odstranění věci z fotky</span><span>Zvětšení videa do 4K</span><span>Automatické titulky</span><span>AI hudba a písnička na přání</span><span>Oddělení zpěvu od hudby</span><span>Náhled na YouTube</span><span>Plakát a leták</span><span>Nový pokoj</span><span>Obří produkt ve městě</span><span>Shorts Studio</span><span>Přesvícení scény</span></div>
 </section>
 <section id="cena">
 <div class="eyebrow">GENVORI PRO · VYBER SI</div>
@@ -135,12 +149,12 @@ details{border-bottom:1px solid var(--line);padding:18px 0}summary{cursor:pointe
 <p class="fine">Platba a aktivace probíhá na genvori.ai. Ceny včetně DPH podle ceníku GENVORI.</p>
 </section>
 <section class="cr">
-<div><div class="eyebrow">PROGRAM PRO TVŮRCE</div><h2>Tvoř.<em>A vydělávej.</em></h2><p class="sub">Zveřejňuj své AI reels s @genvori.ai a předplatné tě nemusí stát nic.</p><a class="btn" style="margin-top:24px" href="https://genvori.ai/creators.html?utm_source=100milionu&amp;utm_medium=tvor&amp;utm_content=creators" target="_blank" rel="noopener">Přidat se k tvůrcům <span>↗</span></a></div>
+<div><div class="eyebrow">PROGRAM PRO TVŮRCE</div><h2>Tvoř.<em>A vydělávej.</em></h2><p class="sub">Zveřejňuj své AI reels s @genvori.ai: předplatné tě nemusí stát nic a můžeš vyhrát <b>100 €</b> každý měsíc.</p><a class="btn" style="margin-top:24px" href="https://genvori.ai/creators.html?utm_source=100milionu&amp;utm_medium=tvor&amp;utm_content=creators" target="_blank" rel="noopener">Přidat se k tvůrcům <span>↗</span></a></div>
 <ol>
 <li><b>4 reels za měsíc = PRO zdarma</b><span>Zveřejníš 4 reels vytvořené na GENVORI jako společný příspěvek s @genvori.ai a 12 € za měsíc se ti vrátí.</span></li>
 <li><b>Oficiální propagace</b><span>Nejlepší reels GENVORI připne a propaguje na svém profilu.</span></li>
 <li><b>Nové modely dřív</b><span>Nové AI modely si vyzkoušíš dřív než ostatní.</span></li>
-<li><b>100 € pro tvůrce měsíce</b><span>Jeden tvůrce každý měsíc dostane 100 €.</span></li>
+<li><b>100 € pro tvůrce měsíce</b><span>Tým hodnotí reels podle nápadu, kvality a dosahu. Vítěz dostane 100 € převodem – první se vyhlašuje začátkem ledna 2027 a soutěží o něj prosincové reels.</span></li>
 </ol>
 </section>
 <section class="faq">

@@ -69,7 +69,7 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 <div id="prog"></div>
 <nav><div class="w">
 <a class="logo" href="#top"><canvas id="logoC" width="34" height="44"></canvas><b>100 MILIONŮ<i>– TY ROZHODNEŠ</i></b></a>
-<div class="nl" id="nl"><a href="#dily">Díly</a><a href="#komentare">Komentáře</a><a href="#tapety">Tapety</a><a href="tvor.html">Tvoř AI</a><a href="#archiv">Archiv</a><a href="#hra">Hra</a></div>
+<div class="nl" id="nl"><a href="#dily">Díly</a><a href="#komentare">Komentáře</a><a href="#tapety">Tvůrci</a><a href="tvor.html">Tvoř AI</a><a href="#archiv">Archiv</a><a href="#hra">Hra</a></div>
 <a class="gcta" href="tvor.html">GENVORI.ai <span>↗</span></a>
 <button class="tg" id="mbtn" type="button" aria-expanded="false">Menu</button>
 </div></nav>
@@ -201,6 +201,12 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 details{border-top:1px solid var(--line);padding:14px 0}details:last-child{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:10px}summary::after{content:"+";color:var(--g);font-size:20px}details[open] summary::after{content:"–"}
 details p{color:var(--mute);margin:10px 0 0}
+.cth{font-size:clamp(48px,6vw,96px);line-height:.95;text-transform:none;letter-spacing:-.01em}
+.clead{font-size:clamp(22px,2.2vw,32px);line-height:1.35;margin:22px 0}
+.cstat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;border-block:1px solid var(--line);padding:22px 0;margin:26px 0}.cstat b{display:block;font-size:19px}.cstat span{color:var(--mute)}
+.cprice{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}.cprice b{font:800 72px/1 "Barlow Condensed",sans-serif}.cprice span{font:500 13px "IBM Plex Mono",monospace;letter-spacing:.14em;color:var(--mute)}
+.plink{display:inline-flex;align-items:center;min-height:52px;padding:0 6px;color:var(--ink);font-weight:700;text-decoration:none;border-bottom:1px solid var(--mute);transition:color .2s,border-color .2s}.plink:hover{color:var(--g);border-color:var(--g)}
+.cimg{width:100%;display:block;border:1px solid var(--line)}.cfoot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:10px;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.16em;color:#7d8a8e}
 #tapety .two,#navod .pb{align-items:start}
 #tapety .two>div:last-child{position:sticky;top:90px}
 .price{font-size:40px}
@@ -208,13 +214,14 @@ details p{color:var(--mute);margin:10px 0 0}
 @media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="tapety" class="reveal" style="border-top:1px solid var(--line)"><div class="w two">
-<div><div class="tag">KOLEKCE TAPET · 1. ŘADA</div><h2>Nos příběh s sebou.</h2>
-<p class="lead">Svět, který pomáháš tvořit, teď i na tvém displeji. Tapety na mobil podle prvních dílů: známé tváře, filmové detaily a noční atmosféra seriálu – na zamčenou obrazovku i plochu.</p>
-<div class="facts"><div>Sada tapet na mobil</div><div>Včetně tajných motivů</div><div>Jednorázový nákup</div><div>Stažení v ZIP</div></div>
-<div class="price">PŘIPRAVUJEME<small>Cenu a prodej spustíme brzy</small></div>
-<div style="margin-top:20px"><details><summary>Známé tváře</summary><p>Kurýr a další postavy přesně tak, jak je znáš z dílů.</p></details><details><summary>Filmové detaily</summary><p>Kufry pětistovek, svítící telefon, noční město.</p></details><details><summary>Tajné motivy</summary><p>Několik tapet uvidíš až po stažení.</p></details></div>
+<div><div class="tag">GENVORI CREATORS PROGRAM</div><h2 class="cth">Tvůrci, kteří mění AI video.</h2>
+<p class="clead">Tvoř AI reels a měj účet zdarma.<br>Každý měsíc vyhraj 100 €.</p>
+<p class="lead">Zveřejni 4 AI reels za měsíc jako společný příspěvek s @genvori.ai a GENVORI PRO máš zdarma. Nejlepšího tvůrce měsíce vybírá tým podle nápadu, kvality a dosahu – první vítěz se vyhlašuje začátkem ledna 2027.</p>
+<div class="cstat"><div><b>4 reels za měsíc</b><span>= GENVORI PRO zdarma</span></div><div><b>Tvůrce měsíce</b><span>výhra převodem</span></div></div>
+<div class="cprice"><b>100 €</b><span>KAŽDÝ MĚSÍC · PRO NEJLEPŠÍHO TVŮRCE</span></div>
+<div class="bs" style="margin-top:22px"><a class="btn l" href="https://genvori.ai/creators.html?utm_source=100milionu&utm_medium=web&utm_content=tvurci" target="_blank" rel="noopener">Přihlásit se do programu <span class="ar">↗</span></a><a class="plink" href="tvor.html">▶ Co je GENVORI</a></div>
 </div>
-<div><p class="px">POSUŇ · KLIKNI PRO ZVĚTŠENÍ</p><div class="gal" id="gal"></div></div>
+<div><img class="cimg" src="tvurci.jpg" alt="Tři telefony se scénami ze seriálu 100 MILIONŮ – Tvoř, vyhraj 100 €" loading="lazy"><div class="cfoot"><span>100 MILIONŮ × GENVORI</span><span>TVOJE VIDEO. TVŮJ PŘÍBĚH.</span></div></div>
 </div></section>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Zvětšená tapeta"><button class="tg" type="button" id="lbx">Zavřít ✕</button><img alt=""></div>
 
@@ -382,7 +389,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}foo
 <p class="lead">Kurýr, auto, telefon, zásilka, město – v příběhu je spousta míst, kde může přirozeně zaznít vaše značka. Spolupráci domluvíme individuálně, zvlášť od jmen diváků.</p></div>
 <div class="vbox"><p style="margin:0 0 14px">Napište nám zprávu na Instagram:</p><a class="btn f" href="https://www.instagram.com/truecrime.cz/">@truecrime.cz ↗</a></div>
 </div></section>
-<footer><div class="w"><span>© 2026 100 MILIONŮ · Tajné spisy – True Crime &amp; Scam CZ</span><nav><a href="#archiv">Archiv</a><a href="#tapety">Tapety</a><a href="tvor.html">Tvoř AI</a><a href="#firmy">Spolupráce</a><a href="#top">Nahoru ↑</a></nav><span>Smyšlený příběh. Postavy a místa jsou vymyšlené.</span></div></footer>
+<footer><div class="w"><span>© 2026 100 MILIONŮ · Tajné spisy – True Crime &amp; Scam CZ</span><nav><a href="#archiv">Archiv</a><a href="#tapety">Tvůrci</a><a href="tvor.html">Tvoř AI</a><a href="#firmy">Spolupráce</a><a href="#top">Nahoru ↑</a></nav><span>Smyšlený příběh. Postavy a místa jsou vymyšlené.</span></div></footer>
 
 <script>
 {
@@ -473,8 +480,9 @@ let auto=!RED;$('#cpl').addEventListener('click',e=>{auto=!auto;e.currentTarget.
 setInterval(()=>{if(!auto||paused)return;if(car.scrollLeft+car.clientWidth>=car.scrollWidth-4)car.scrollTo({left:0,behavior:'smooth'});else stepC(1)},4000);
 // ---------- wallpapers + lightbox
 const ws=['w1.jpg','w2.jpg','w3.jpg','w4.jpg','w5.jpg','t1.jpg','t2.jpg','t3.jpg'];
-$('#gal').innerHTML=ws.map((s,i)=>`<button type="button" data-i="${i}" aria-label="Zvětšit tapetu ${i+1}"><img src="${s}" alt="Tapeta ${i+1}" loading="lazy"></button>`).join('');
-const lb=$('#lb');$('#gal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;lb.querySelector('img').src=ws[b.dataset.i];lb.classList.add('on');$('#lbx').focus()});
+if($('#gal')){$('#gal').innerHTML=ws.map((s,i)=>`<button type="button" data-i="${i}" aria-label="Zvětšit tapetu ${i+1}"><img src="${s}" alt="Tapeta ${i+1}" loading="lazy"></button>`).join('');
+}
+const lb=$('#lb');if($('#gal'))$('#gal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;lb.querySelector('img').src=ws[b.dataset.i];lb.classList.add('on');$('#lbx').focus()});
 const cl=()=>lb.classList.remove('on');$('#lbx').addEventListener('click',cl);lb.addEventListener('click',e=>{if(e.target===lb)cl()});addEventListener('keydown',e=>{if(e.key==='Escape')cl()});
 // ---------- archive
 const FP='<svg class="fp" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 15V4h11M41 4h11v11M52 41v11H41M15 52H4V41" stroke-width="2.6"/><path d="M18 22a11 11 0 0 1 20 1"/><path d="M16 28a12 12 0 0 1 24 0c0 4-1 8-3 11"/><path d="M20 30a8 8 0 0 1 16-1c0 5-1 9-4 13"/><path d="M24 31a4 4 0 0 1 8 0c0 6-2 10-5 13"/><path d="M28 31c0 5-1 9-4 12"/><path d="M16 34c0 3 1 6 2 8"/><path d="M20 37c1 3 1 5 3 7"/><path d="M14 18a16 16 0 0 1 28 0"/></svg>';
