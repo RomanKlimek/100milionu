@@ -35,6 +35,7 @@ h2{letter-spacing:.005em}
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
 <style>.hero h1 span.tc{opacity:0;color:inherit;text-shadow:inherit}.hero h1 span.tc.on{opacity:1}.hero h1 span.tcur{display:inline-block;width:.07em;height:.82em;background:var(--g);color:transparent;margin-left:.08em;vertical-align:-.02em;font-size:1em;animation:tblink 1s steps(1) infinite;overflow:hidden}@keyframes tblink{50%{opacity:0}}</style>
+<style>i.tci{font-style:normal;display:inline}.tcur2{display:inline-block;width:.07em;height:.82em;background:var(--g);margin-left:.08em;vertical-align:-.02em;animation:tblink 1s steps(1) infinite}</style>
 </head>
 <body>
 
@@ -286,12 +287,12 @@ details p{color:var(--mute);margin:10px 0 0}
 <section id="archiv" class="reveal"><div class="w">
 <div class="stop"><span>100 MILIONŮ / KOMUNITA</span><span>SKUTEČNÁ JMÉNA. SKUTEČNÉ ROLE.</span></div>
 <div class="aintro">
-<div><div class="amono">ARCHIV 100 MILIONŮ</div><h2 class="ah2">Tvoje jméno patří<span>do archivu.</span></h2></div>
+<div><div class="amono">ARCHIV 100 MILIONŮ</div><h2 class="ah2" data-tt>Tvoje jméno patří<span>do archivu.</span></h2></div>
 <div><p class="alead">Hodně lidí příběh sleduje.<br>Jen málo se stane jeho součástí.</p><p class="adesc">Seznam se s diváky, jejichž jména se dostala do světa 100 MILIONŮ – nebo tam právě míří.</p></div>
 </div>
 <div class="ag">
-<div class="clip"><div class="vwrap"><video id="pvid" muted loop playsinline autoplay preload="metadata" poster="klip_d1.jpg"><source src="klip_d1.mp4" type="video/mp4"></video><span class="vtag">● DÍL 1 · NÁLEZ</span></div></div>
-<div><div class="amono sm">Z OPRAVDOVÝCH DÍLŮ</div><h3>Skutečná jména.<span>V našem světě.</span></h3>
+<div class="clip"><div class="vwrap"><video id="pvid" controls muted loop playsinline autoplay preload="metadata" poster="zaznamy.jpg"><source src="zaznamy.mp4" type="video/mp4"></video><span class="vtag">● ZÁZNAMY · DÍL 2</span></div></div>
+<div><div class="amono sm">Z OPRAVDOVÝCH DÍLŮ</div><h3 data-tt>Skutečná jména.<span>V našem světě.</span></h3>
 <p class="lead">Podívej se, jak se diváci stávají součástí příběhu. Každé jméno, které se objeví v dílu, tu hned po vydání dostane svůj spis.</p>
 <div class="parts" id="parts"></div>
 <p class="pcap" id="pcap"></p>
@@ -461,12 +462,13 @@ const nj=n=>n===1?'jméno':(n<5?'jména':'jmen');const pEl=$('#parts');pEl.inner
 function showPart(i){const p=PARTS[i];if(!p.live){$('#pcap').textContent='DÍL '+p.ep+' · Vychází 13. 12. Kde se jméno objeví? Překvapení – koukni se na díl a najdi ho.';return}const v=$('#pvid');if(p.vid&&v){v.poster=p.img;v.src=p.vid;v.play().catch(()=>{})}$('.vtag').textContent='● DÍL '+p.ep;$('#pcap').textContent=p.cap;$$('#parts button').forEach((b,k)=>b.classList.toggle('on',k===i))}
 pEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showPart(+b.dataset.i)});if(PARTS.length)showPart(PARTS.length-1);
 const dEl=$('#dos');try{new IntersectionObserver((en,o)=>{en.forEach(e=>{if(e.isIntersecting){dEl.classList.add('decode');o.disconnect()}})},{threshold:.2}).observe(dEl)}catch(_){dEl.classList.add('decode')}
-dEl.innerHTML=files.map((f,i)=>`<div class="dossier${i===0?' open':''}" style="--o:${i}"><button type="button" aria-expanded="${i===0}"><span><small>SPIS 100M-${String(i+1).padStart(4,'0')}</small><b></b></span>${FP}</button><div class="body"><p class="r"></p><p class="st3"></p><p class="w2"></p><a class="ig" target="_blank" rel="noopener"></a></div></div>`).join('')+`<div class="dossier empty">SPIS 100M-${String(files.length+1).padStart(4,'0')} · volné místo – může být tvoje.</div>`;
+dEl.innerHTML=files.map((f,i)=>`<div class="dossier" style="--o:${i}"><button type="button" aria-expanded="false"><span><small>SPIS 100M-${String(i+1).padStart(4,'0')}</small><b></b></span>${FP}</button><div class="body"><p class="r"></p><p class="st3"></p><p class="w2"></p><a class="ig" target="_blank" rel="noopener"></a></div></div>`).join('')+`<div class="dossier empty">SPIS 100M-${String(files.length+1).padStart(4,'0')} · volné místo – může být tvoje.</div>`;
 [...dEl.querySelectorAll('.dossier:not(.empty)')].forEach((el,i)=>{const f=files[i];el.querySelector('b').textContent='@'+f.h;el.querySelector('.r').textContent=f.role;el.querySelector('.st3').textContent=(f.s==='f'?'Dne '+f.date+' se objevil v příběhu · díl ':'Dne '+f.date+' se objeví v příběhu · díl ')+f.ep;el.querySelector('.w2').textContent=f.where?'Najdeš ho v dílu '+f.ep+': '+f.where+'.':'Kde? Překvapení 🤫 Koukni se na díl '+f.ep+' a najdi ho.';const a=el.querySelector('.ig');a.href='https://www.instagram.com/'+encodeURIComponent(f.h)+'/';a.textContent='Zobrazit @'+f.h+' na Instagramu ↗';
  el.querySelector('button').addEventListener('click',()=>{const o=el.classList.toggle('open');el.querySelector('button').setAttribute('aria-expanded',o)})});
 }
 </script>
 <script>document.addEventListener('click',e=>{const a=e.target.closest('a[href^="http"]');if(!a)return;try{const h=new URL(a.href).hostname.replace('www.','');window.va('event',{name:'Odkaz ven',data:{kam:h,text:(a.textContent||'').trim().slice(0,40)}})}catch(_){}});</script>
 <script>(function(){const h=document.querySelector('.hero h1');if(!h||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const chars=[];const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();[...c.textContent].forEach(ch=>{const sp=document.createElement('span');sp.textContent=ch;sp.className='tc';f.appendChild(sp);chars.push(sp)});c.replaceWith(f)}else walk(c)})};walk(h);const cur=document.createElement('span');cur.className='tcur';h.appendChild(cur);let i=0;const t=setInterval(()=>{if(i<chars.length){chars[i].classList.add('on');chars[i].after(cur);i++}else clearInterval(t)},45)})();</script>
+<script>(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.querySelectorAll('[data-tt]').forEach(h=>{const ch=[];const walk=n=>[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();[...c.textContent].forEach(x=>{const s=document.createElement('i');s.className='tci';s.textContent=x;s.style.opacity=0;f.appendChild(s);ch.push(s)});c.replaceWith(f)}else walk(c)});walk(h);const cur=document.createElement('i');cur.className='tcur2';const io=new IntersectionObserver(e=>{if(!e[0].isIntersecting)return;io.disconnect();let i=0;const t=setInterval(()=>{if(i<ch.length){ch[i].style.opacity=1;ch[i].after(cur);i++}else{clearInterval(t);setTimeout(()=>cur.remove(),1500)}},44)},{threshold:.2});io.observe(h)})})();</script>
 </body>
 </html>
