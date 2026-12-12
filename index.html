@@ -51,7 +51,7 @@ nav .w{display:flex;align-items:center;gap:16px;height:64px}
 .tg{flex:none;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px 'DM Sans',sans-serif;cursor:pointer}
 .gcta{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:40px;padding:0 18px;line-height:1;background:var(--g);color:#0b1a0c;font:800 14px "DM Sans",sans-serif;text-decoration:none;animation:epulse 3.9s ease-in-out infinite}.gcta:hover{filter:brightness(1.1)}
 .fctl{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;gap:8px}.fctl .tg{background:rgba(16,20,23,.92);backdrop-filter:blur(6px);font:500 12px "IBM Plex Mono",monospace;letter-spacing:.06em;min-height:36px}
-@media(max-width:600px){.logo b i{display:none}.hero h1 span{white-space:normal!important}.gcta{padding:0 10px;gap:8px;font-size:12px}.fctl{right:10px;bottom:10px}}
+@media(max-width:600px){.fctl{left:auto;right:8px;bottom:8px;gap:6px}.fctl .tg{min-height:32px;padding:0 9px;font-size:10px}.fctl #mot span{font-size:0}.fctl #mot span::before{content:"⏸";font-size:13px}.fctl #mot[aria-pressed=true] span::before{content:"▶"}.fctl #mus span{font-size:0}.fctl #mus span::before{content:"♪";font-size:14px}.pc .price{font-size:30px}.logo b i{display:none}.hero h1 span{white-space:normal!important}.gcta{padding:0 10px;gap:8px;font-size:12px}.fctl{right:10px;bottom:10px}}
 .trans{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 26px;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.18em;color:#7d8a8e;margin-bottom:22px}.trans .tb{color:var(--g)}.trans i{font-style:normal;animation:tblink 1s steps(1) infinite}
 .btn,.abtn,.gcta,.aenter,.kc,.dossier,.parts button,.ep{transition:transform .2s,background .2s,color .2s,border-color .2s,box-shadow .2s}
 .btn:hover,.abtn:hover,.gcta:hover,.aenter:hover,.parts button:hover{transform:translateY(-3px)}
@@ -311,7 +311,7 @@ details p{color:var(--mute);margin:10px 0 0}
 <div><p class="alead">Hodně lidí příběh sleduje.<br>Jen málo se stane jeho součástí.</p><p class="adesc">Seznam se s diváky, jejichž jména se dostala do světa 100 MILIONŮ – nebo tam právě míří.</p></div>
 </div>
 <div class="ag">
-<div class="clip"><div class="vwrap"><video id="pvid" controls muted loop playsinline autoplay preload="metadata" poster="zaznamy.jpg"><source src="zaznamy.mp4" type="video/mp4"></video><span class="vtag">● ZÁZNAMY · DÍL 2</span></div></div>
+<div class="clip"><div class="vwrap"><video id="pvid" muted loop playsinline autoplay preload="metadata" poster="zaznamy.jpg"><source src="zaznamy.mp4" type="video/mp4"></video><span class="vtag">● ZÁZNAMY · DÍL 2</span></div></div>
 <div><div class="amono sm">Z OPRAVDOVÝCH DÍLŮ</div><h3 data-tt>Skutečná jména.<span>V našem světě.</span></h3>
 <p class="lead">Podívej se, jak se diváci stávají součástí příběhu. Každé jméno, které se objeví v dílu, tu hned po vydání dostane svůj spis.</p>
 <div class="parts" id="parts"></div>
