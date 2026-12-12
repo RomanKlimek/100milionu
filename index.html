@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>100 MILIONŮ – Ty rozhodneš</title>
+<meta name="claude:search" content="Web interaktivního seriálu 100 MILIONŮ, kde diváci v komentářích hlasují, jak bude příběh pokračovat. Animovaný pixelový kurýr s taškou peněz běhá po stránce, telefonuje a sbírá bankovky; dále přehled dílů, výsledky hlasování, archiv fanoušků, tapety, návod a retro hra. Tmavý noční vzhled se zelenými a žlutými akcenty jako web seriálu nebo herní fanouškovská stránka.">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;600;800&family=Space+Mono:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0e10;--bg2:#101417;--card:#161c1f;--ink:#f3f1e9;--mute:#a3acaf;--g:#a8ff3e;--gd:#2f7a32;--y:#ffd600;--r:#ff5a4e;--line:#243032}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Hanken Grotesk',Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(34px,5.6vw,56px)}
+a{color:inherit}.w{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:84px 0;position:relative}
+.tag{color:var(--g);font-family:"Space Mono",monospace;font-weight:700;font-size:13px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:16px}
+.lead{color:var(--mute);max-width:640px;font-size:17px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;font-weight:800;text-decoration:none;border:2px solid var(--g);color:var(--ink);background:transparent;cursor:pointer;font-size:16px;font-family:'Hanken Grotesk',sans-serif}
+.btn.f{background:var(--g);color:#0b1a0c}.btn.l{background:var(--ink);color:#111;border-color:var(--ink)}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.btn .ar{font-size:18px}
+.px{font-family:"Space Mono",monospace;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.reveal.pend{opacity:0;transform:translateY(28px)}.reveal{transition:opacity .8s,transform .8s}
+body.paused *{animation-play-state:paused!important}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+section{border-top:1px solid #1d3a17!important}
+h2{letter-spacing:.005em}
+.btn{border-radius:0;letter-spacing:.01em;transition:transform .15s,box-shadow .15s}.btn.f{box-shadow:0 0 0 0 rgba(168,255,62,0)}.btn.f:hover{box-shadow:0 0 28px rgba(168,255,62,.35)}
+.vbox,.ep,.st,.dossier,.facts div{background:linear-gradient(180deg,#151b1d,#111618)}
+.hero h1 span{text-shadow:0 0 40px rgba(255,214,0,.18)}
+.tag::before{content:"";display:inline-block;width:8px;height:8px;background:var(--g);margin-right:10px;vertical-align:1px;box-shadow:0 0 10px var(--g)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:var(--g);z-index:30}
+nav{position:sticky;top:0;z-index:20;background:rgba(11,14,16,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:16px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.logo canvas{width:34px;height:44px;image-rendering:pixelated}
+.logo b{font-family:Anton,sans-serif;font-weight:400;font-size:20px;line-height:1}.logo b i{color:var(--y);font-style:normal;display:block;font-size:13px;font-family:Inter;font-weight:800;letter-spacing:.12em}
+.nl{display:flex;gap:18px;flex:1;justify-content:center}
+.nl a{text-decoration:none;color:var(--mute);font-weight:600;font-size:14px;white-space:nowrap}.nl a:hover{color:var(--ink)}
+.tg{flex:none;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px 'Hanken Grotesk',sans-serif;cursor:pointer}
+.tg i{width:8px;height:8px;border-radius:50%;background:#556}.tg.on i{background:var(--g);box-shadow:0 0 8px var(--g)}
+#mbtn{display:none}
+@media(max-width:980px){.nl{display:none}.nl.open{display:flex;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:#0b0e10;border-bottom:1px solid var(--line)}.nl.open a{padding:14px 20px;border-top:1px solid var(--line)}#mbtn{display:flex}.hide-s{display:none}}
+</style>
+<div id="prog"></div>
+<nav><div class="w">
+<a class="logo" href="#top"><canvas id="logoC" width="34" height="44"></canvas><b>100 MILIONŮ<i>TY ROZHODNEŠ</i></b></a>
+<div class="nl" id="nl"><a href="#dily">Díly</a><a href="#tapety">Tapety</a><a href="#navod">Návod</a><a href="#archiv">Archiv</a><a href="#hra">Hra</a></div>
+<button class="tg" id="mus" type="button" aria-pressed="false"><i></i><span>Hudba</span></button>
+<button class="tg hide-s" id="mot" type="button" aria-pressed="false"><span>Zastavit pohyb</span></button>
+<button class="tg" id="mbtn" type="button" aria-expanded="false">Menu</button>
+</div></nav>
+<audio id="aud" src="hudba.mp3" loop preload="none"></audio>
+
+<style>
+.hero{min-height:calc(100vh - 64px);display:flex;flex-direction:column;justify-content:flex-end;padding:0;overflow:hidden;background:#0b0e10}
+.hero .art{position:absolute;right:0;top:0;width:55%;height:100%;object-fit:cover;object-position:center 22%;filter:saturate(.9) brightness(.8)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0b0e10 0%,#0b0e10 42%,rgba(11,14,16,.6) 52%,rgba(11,14,16,.1) 70%),linear-gradient(0deg,#0b0e10 0%,rgba(11,14,16,0) 30%)}
+.hero .w{position:relative;z-index:2;width:100%;padding-top:60px}
+.kick{display:flex;gap:18px;flex-wrap:wrap;color:var(--mute);font-weight:600;font-size:14px;margin-bottom:18px}.kick b{color:var(--g)}
+.hero h1{font-size:clamp(48px,7.2vw,100px);line-height:1.12;margin-top:6px}
+.hero h1 span{color:var(--y);white-space:nowrap}
+.hero h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--ink)}
+.kick{margin-bottom:26px}
+.hero p{font-size:clamp(17px,2vw,20px);color:#d8dcd6;max-width:520px;margin:18px 0 28px}
+.bs{display:flex;flex-wrap:wrap;gap:12px}
+.hb{display:flex;justify-content:space-between;margin-top:40px;gap:12px;flex-wrap:wrap}
+.stage{position:relative;z-index:2;height:180px;margin-top:10px;border-top:1px solid #1f3a22;background:linear-gradient(#0e1214,#0b0e10)}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.stage .msg{position:absolute;right:24px;top:16px;font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.2em;color:#cfd6d2;letter-spacing:.08em}
+@media(max-width:760px){.hero .art{width:100%;opacity:.45}.hero::before{background:linear-gradient(180deg,rgba(11,14,16,.3),#0b0e10 85%)}}
+</style>
+<header class="hero" id="top">
+<img class="art" src="hero.jpg" alt="Kurýr stojí v noci v obýváku mezi taškami s penězi">
+<div class="w">
+<div class="kick"><b>KAŽDÁ VOLBA MÁ SVÉ NÁSLEDKY.</b><span>Smyšlený příběh. Nečekané zvraty.</span></div>
+<h1>Našel jsi <span>100 milionů.</span><br>Co <em>uděláš</em>?</h1>
+<p>Smyšlené příběhy. Těžká rozhodnutí. Každý díl končí volbou a tvůj hlas v komentářích rozhodne, jak bude příběh pokračovat.</p>
+<div class="bs"><a class="btn f" href="https://www.instagram.com/truecrime.cz/reel/Dg11IdMta2y/">▶ Začni dílem 1 <span class="ar">↗</span></a><a class="btn l" href="https://www.instagram.com/truecrime.cz/reels/">Sleduj na Instagramu <span class="ar">↗</span></a><a class="btn" href="#hra">Hra – připravujeme</a></div>
+<div class="hb"><span class="px">01 / NÁLEZ</span><span class="px">POSOUVEJ A MĚŇ DĚJ ↓</span></div>
+</div>
+<div class="stage" data-scene="hero"><canvas></canvas><div class="msg">ZBÝVÁ 13 MINUT_</div></div>
+</header>
+
+<style>
+#hlas{background:var(--bg2);border-top:1px solid var(--line);transition:background .5s}
+#hlas.ch-a{background:#13211a}#hlas.ch-b{background:#211a13}
+.vg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.vbox{background:var(--card);border:1px solid var(--line);padding:26px}
+.vbox .h{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:700;color:var(--mute);margin-bottom:16px}.vbox .h em{color:var(--g);font-style:normal}
+.vr{margin:14px 0}.vr .n{display:flex;justify-content:space-between;font-family:Anton,sans-serif;font-size:30px}
+.bar{height:12px;background:#28323a;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;width:0;background:var(--g);transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.vr.l .n{color:var(--mute)}.vr.l .bar i{background:#6b777b}
+.chs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:22px}
+.ch{display:block;text-decoration:none;border:2px solid var(--line);padding:16px;background:#0f1416;transition:border-color .3s,transform .3s}
+.ch:hover,.ch:focus-visible{transform:translateY(-3px)}.ch b{font-family:Anton,sans-serif;font-weight:400;font-size:26px;display:block}.ch span{color:var(--mute);font-size:14px}
+.ch.a:hover,.ch.a:focus-visible{border-color:var(--g)}.ch.b:hover,.ch.b:focus-visible{border-color:var(--y)}
+.ch .k{display:inline-grid;place-items:center;width:30px;height:30px;background:var(--g);color:#0b1a0c;font-family:Anton;margin-right:8px}.ch.b .k{background:var(--y)}
+@media(max-width:860px){.vg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="hlas" class="reveal"><div class="w vg">
+<div><div class="tag">DÍL 2 · HLASOVÁNÍ PROBÍHÁ</div>
+<h2>Marek ví o taškách.<br><span style="color:var(--g)">Co uděláš?</span></h2>
+<p class="lead">Kurýr nikdy neřekl „tašky“. Obě jsou doma, peníze má pod mikinou. Někdo je sem oba dostal – a Marek ví víc, než říká. Rozhodni, co bude v dílu 3.</p>
+<div class="chs">
+<a class="ch a" data-choice="a" data-ep2 href="https://www.instagram.com/truecrime.cz/reels/"><span class="k">A</span><b>KONFRONTACE</b><span>Zeptej se, jak věděl o taškách.</span></a>
+<a class="ch b" data-choice="b" data-ep2 href="https://www.instagram.com/truecrime.cz/reels/"><span class="k">B</span><b>HRÁT S NÍM</b><span>Skryj podezření, nech ho mluvit.</span></a>
+</div>
+<p class="px" style="margin-top:16px;line-height:1.9">NAPIŠ DO KOMENTÁŘŮ A NEBO B<br><span style="color:var(--y)">NEJLEPŠÍ KOMENTÁŘE SE OBJEVÍ V DÍLU 3</span></p>
+</div>
+<div>
+<div class="vbox"><div class="h"><span>PRŮBĚŽNÝ STAV · DÍL 2</span><em id="vst">HLASOVÁNÍ PROBÍHÁ</em></div>
+<div class="vr"><div class="n"><span>A · KONFRONTACE</span><span id="pa"></span></div><div class="bar"><i id="ba"></i></div></div>
+<div class="vr" style="--g:var(--y)"><div class="n"><span>B · HRÁT S NÍM</span><span id="pb"></span></div><div class="bar"><i id="bb" style="background:var(--y)"></i></div></div>
+<p id="vnote" style="color:var(--mute);font-size:13px;margin:18px 0 0"></p></div>
+<div class="vbox" style="margin-top:14px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap"><span style="color:var(--mute);font-size:14px;font-weight:700">DÍL 1 · VRÁTIT, NEBO NECHAT?</span><span style="font-family:Anton;font-size:24px;color:var(--g)">✔ VRÁTIT 92 % · NECHAT 8 %</span></div>
+</div>
+</div></section>
+
+<style>
+#dily{border-top:1px solid var(--line)}
+.dh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 2px 10px;scrollbar-width:thin}
+.ep{flex:0 0 min(270px,78vw);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column}
+.ep img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block}
+.ep div{padding:16px}.ep small{color:var(--g);font-weight:800;font-size:13px}.ep h3{font-size:28px;margin:6px 0}.ep span{color:var(--mute);font-size:14px}
+.ep.next{justify-content:center;align-items:center;text-align:center;border-style:dashed;min-height:420px}
+.cc{display:flex;gap:10px}.cc button{width:48px;height:48px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+</style>
+<section id="dily" class="reveal"><div class="w">
+<div class="dh"><div><div class="tag">PŘÍBĚH ZATÍM · 1. ŘADA</div><h2>Každá volba. Každá kapitola.</h2>
+<p class="lead">Začni nálezem a sleduj každý zvrat. Příběh se rozvíjí jedno rozhodnutí po druhém.</p></div>
+<div class="cc"><button type="button" id="cp" aria-label="Předchozí">←</button><button type="button" id="cpl" aria-label="Zastavit posun">Ⅱ</button><button type="button" id="cn" aria-label="Další">→</button></div></div>
+<div class="car" id="car"></div>
+<div class="bs" style="margin-top:18px"><a class="btn f" href="https://www.instagram.com/truecrime.cz/reel/Dg11IdMta2y/">Začni dílem 1</a><a class="btn" href="https://www.instagram.com/truecrime.cz/reels/">Nejnovější díl</a></div>
+</div></section>
+
+<style>
+.inter{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:0;background:#0d1113}
+.inter .stage{height:210px;margin:0;border:0;background:none}
+.inter .msg{left:24px;right:auto;top:20px;color:var(--g)}
+</style>
+<div class="inter"><div class="stage" data-scene="inter"><canvas></canvas><div class="msg">POKRAČUJ_</div></div></div>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:22px 0}
+.facts div{border:1px solid var(--line);padding:12px 14px;background:var(--card);font-weight:600;font-size:14px}
+.price{font-family:Anton,sans-serif;font-size:48px;color:var(--y);line-height:1}.price small{display:block;font-family:Inter;font-size:13px;color:var(--mute);font-weight:600;margin-top:6px}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.gal button{flex:0 0 min(170px,42vw);scroll-snap-align:start;padding:0;border:1px solid var(--line);background:none;cursor:zoom-in}
+.gal img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block}
+details{border-top:1px solid var(--line);padding:14px 0}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:10px}summary::after{content:"+";color:var(--g);font-size:20px}details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin:10px 0 0}
+#tapety .two,#navod .pb{align-items:start}
+#tapety .two>div:last-child{position:sticky;top:90px}
+.price{font-size:40px}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.92);display:none;place-items:center;padding:20px}#lb.on{display:grid}#lb img{max-height:90vh;max-width:100%}#lb button{position:absolute;top:16px;right:16px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="tapety" class="reveal" style="border-top:1px solid var(--line)"><div class="w two">
+<div><div class="tag">KOLEKCE TAPET · 1. ŘADA</div><h2>Nos příběh s sebou.</h2>
+<p class="lead">Svět, který pomáháš tvořit, teď i na tvém displeji. Tapety na mobil podle prvních dílů: známé tváře, filmové detaily a noční atmosféra seriálu – na zamčenou obrazovku i plochu.</p>
+<div class="facts"><div>Sada tapet na mobil</div><div>Včetně tajných motivů</div><div>Jednorázový nákup</div><div>Stažení v ZIP</div></div>
+<div class="price">PŘIPRAVUJEME<small>Cenu a prodej spustíme brzy</small></div>
+<div style="margin-top:20px"><details><summary>Známé tváře</summary><p>Kurýr, Marek a další postavy přesně tak, jak je znáš z dílů.</p></details><details><summary>Filmové detaily</summary><p>Kufry pětistovek, svítící telefon, déšť za oknem bistra.</p></details><details><summary>Tajné motivy</summary><p>Několik tapet uvidíš až po stažení.</p></details></div>
+</div>
+<div><p class="px">POSUŇ · KLIKNI PRO ZVĚTŠENÍ</p><div class="gal" id="gal"></div></div>
+</div></section>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Zvětšená tapeta"><button class="tg" type="button" id="lbx">Zavřít ✕</button><img alt=""></div>
+
+<style>
+.feat{background:linear-gradient(135deg,#12210f,#0b0e10 55%);border-top:1px solid var(--line)}
+.mock{position:relative;border:1px solid var(--line);overflow:hidden}
+.mock img{width:100%;display:block;filter:brightness(.75)}
+.mock .ph{position:absolute;left:8%;top:10%;width:46%;background:rgba(10,12,14,.92);border:1px solid #3a4447;padding:14px;font-size:14px}
+.mock .ph b{color:var(--g);font-size:12px;display:block;margin-bottom:8px}
+.mock .ph div{padding:8px 0;border-top:1px solid #263033;color:#cfd6d2}.mock .ph div.me{color:var(--y);font-weight:800}
+.mock .lbl{position:absolute;right:12px;bottom:10px;font-size:12px;color:#cfd6d2;background:rgba(0,0,0,.6);padding:4px 8px}
+.steps{display:grid;gap:12px;margin:24px 0}
+.st{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;border:1px solid var(--line);background:var(--card);padding:16px}
+.st b{font-family:"Space Mono",monospace;font-size:14px;font-weight:700;color:var(--g)}.st p{margin:0}.st strong{display:block;font-size:17px}
+</style>
+<section id="jmeno" class="feat reveal"><div class="w two">
+<div class="mock"><img src="jmeno.jpg" alt="Marek ukazuje kurýrovi telefon v bistru" loading="lazy">
+<div class="ph"><b>● KONTAKTY V MARKOVĚ TELEFONU</b><div>Bára – bistro</div><div class="me">@TVOJE_JMENO</div><div>Neznámé číslo</div><div>Lukáš servis</div></div>
+<span class="lbl">Ukázka · skutečná scéna se liší</span></div>
+<div><div class="tag">CHCEŠ SE OBJEVIT V DALŠÍM DÍLU?</div><h2>Tvoje jméno. Přímo v příběhu.</h2>
+<p class="lead">Nejen se dívej – nech celé publikum vidět své jméno. Nejlepší komentáře zapíšeme do scény: do kontaktů v telefonu, na zvonek v domě, na SPZ auta nebo do Markova zápisníku.</p>
+<div class="steps">
+<div class="st"><b>01</b><p><strong>Hlasuj v komentářích</strong>Napiš A nebo B a proč. Čím lepší nápad, tím větší šance.</p></div>
+<div class="st"><b>02</b><p><strong>Vybereme nejlepší</strong>Po uzavření hlasování vybereme komentáře, které nás nejvíc bavily.</p></div>
+<div class="st"><b>03</b><p><strong>Staň se součástí příběhu</strong>Tvoje jméno se objeví ve scéně a dostaneš vlastní spis v Archivu. Zdarma.</p></div>
+</div>
+<a class="btn f" href="https://www.instagram.com/truecrime.cz/reels/">Jdu hlasovat ↗</a></div>
+</div></section>
+
+<style>
+#archiv{border-top:1px solid var(--line)}
+.ag{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start;margin-top:30px}
+.clip{border:3px solid #1f3a22;background:#000}.clip img{width:100%;display:block}
+.ag h3{font-size:clamp(36px,4.6vw,60px)}.ag h3 span{color:var(--g);display:block}
+.parts{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 16px}
+.parts button{min-height:72px;padding:10px 22px;border:2px solid var(--g);background:none;color:var(--ink);text-align:left;cursor:pointer;font:800 18px 'Hanken Grotesk',sans-serif}
+.parts button small{display:block;font:13px "Space Mono",monospace;letter-spacing:.08em;margin-top:6px;color:var(--mute)}
+.parts button.on{background:var(--g);color:#0b1a0c}.parts button.on small{color:#0b1a0c}
+.pcap{font-family:"Space Mono",monospace;color:var(--g);font-size:15px;line-height:1.6}
+.dos{display:grid;gap:14px}
+.dossier{border:1px solid var(--line);background:var(--card);position:relative}
+.dossier::before{content:"";position:absolute;top:-1px;left:-1px;width:64px;height:4px;background:var(--g)}
+.dossier button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 20px;width:100%;box-sizing:border-box}
+.dossier button:focus-visible{outline:3px solid var(--y)}
+.dossier small{display:block;font:13px "Space Mono",monospace;letter-spacing:.18em;color:var(--mute);margin-bottom:8px}
+.dossier b{font-size:26px;font-weight:800;letter-spacing:-.01em}
+.fp{width:54px;height:54px;flex:none;color:var(--g)}
+.dossier .body{display:none;padding:0 20px 20px;border-top:1px solid var(--line)}
+.dossier.open .body{display:block}
+.dossier .body p{margin:14px 0 0}.dossier .body .st3{font-family:"Space Mono",monospace;color:var(--g)}
+.dossier .body a{display:inline-block;margin-top:14px;color:var(--g);font-weight:600;text-underline-offset:4px}
+.dossier{transition:border-color .2s}.dossier:hover{border-color:#3d4a3a}
+.dossier.empty{border-style:dashed;padding:22px 20px;color:var(--mute)}
+@media(max-width:1000px){.ag{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="archiv" class="reveal"><div class="w">
+<div class="tag">ARCHIV SPISŮ · Z OPRAVDOVÝCH DÍLŮ</div>
+<div class="ag">
+<div class="clip"><img id="pimg" src="arch_d2.jpg" alt="Účtenka se jménem fanouška v bistru, díl 2" loading="lazy"></div>
+<div><h3>Skutečná jména.<span>V našem světě.</span></h3>
+<p class="lead">Podívej se, jak se diváci stávají součástí scény. Každé jméno, které se objevilo v dílu, má tady svůj spis.</p>
+<div class="parts" id="parts"></div>
+<p class="pcap" id="pcap"></p>
+<a class="btn f" href="https://www.instagram.com/truecrime.cz/reels/" style="margin-top:14px">Jdu hlasovat ↗</a>
+<p style="color:var(--mute);font-size:14px;margin-top:14px">Zdarma: nejlepší komentáře se objeví v dalším dílu.</p>
+</div>
+<div><div class="px" style="color:var(--g);margin-bottom:14px">SPISY / OTEVŘI SPIS</div><div class="dos" id="dos"></div></div>
+</div>
+</div></section>
+
+<style>
+#navod{border-top:1px solid var(--line)}
+.pb{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}
+.ul{list-style:none;padding:0;margin:20px 0;display:grid;gap:10px}.ul li{padding-left:28px;position:relative}.ul li::before{content:"✔";position:absolute;left:0;color:var(--g);font-weight:800}
+.pc{border:2px solid var(--g);background:var(--card);padding:26px;align-self:start}
+.prev{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:20px}.prev figure{flex:0 0 min(260px,70vw);margin:0;scroll-snap-align:start;border:1px solid var(--line);background:var(--card)}.prev img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.prev figcaption{padding:10px 12px;font-weight:700;font-size:14px}
+@media(max-width:860px){.pb{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="navod" class="reveal"><div class="w pb">
+<div><div class="tag">ZA OPONOU · NÁVOD V ČEŠTINĚ</div><h2>Sleduj příběhy. Nauč se postup. Tvoř vlastní.</h2>
+<p class="lead">Kompletní postup, jak vzniká tenhle seriál – od prvního nápadu až po hotové video. Pro začátečníky, s hotovými zadáními, příklady a kontrolními seznamy.</p>
+<ul class="ul"><li>Jak vymyslet příběh, který končí volbou</li><li>Postavy, které vypadají v každé scéně stejně</li><li>Hlasy vypravěče a postav</li><li>Titulky, karty, hudba a zvuky bez problémů s autorskými právy</li><li>Střih a vydání na YouTube, Instagram a TikTok</li></ul>
+<div class="prev"><figure><img src="p1.jpg" alt="Scéna z pračky" loading="lazy"><figcaption>Od nápadu ke scéně</figcaption></figure><figure><img src="p2.jpg" alt="Scéna z auta" loading="lazy"><figcaption>Stejná postava v každém záběru</figcaption></figure><figure><img src="w5.jpg" alt="Scéna u okna bistra" loading="lazy"><figcaption>Napětí, světlo a atmosféra</figcaption></figure></div>
+</div>
+<div class="pc"><div class="tag">NÁVOD · STANDARD</div><div class="price">PŘIPRAVUJEME<small>Bonus k návodu: tvoje jméno v jednom z dalších dílů</small></div>
+<div style="margin-top:20px"><details><summary>Co dostanu a kdy?</summary><p>Návod v PDF ke stažení hned po nákupu. Jméno v dílu a přístup ke hře přijdou zvlášť.</p></details><details><summary>Je to pro začátečníky?</summary><p>Ano. Postup jde krok za krokem a nepotřebuješ žádné zkušenosti.</p></details><details><summary>Kdy bude hra?</summary><p>Hra je ve vývoji. Datum spuštění oznámíme na Instagramu.</p></details></div></div>
+</div></section>
+
+<style>
+#hra{border-top:1px solid var(--line);background:#07090b;overflow:hidden}
+.gw{position:relative;border:3px solid #22302a;height:340px;overflow:hidden;margin-top:28px;background:linear-gradient(#0a1424,#152238 60%,#0e1a12 60%)}
+.gw .stage{position:absolute;inset:0;height:auto;margin:0;border:0;background:none}
+.gw .hud{position:absolute;left:16px;top:14px;font-family:"Press Start 2P",monospace;font-size:10px;color:var(--g);z-index:3;line-height:1.9}
+.gw .hud span{color:var(--y)}
+.blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+</style>
+<section id="hra" class="reveal"><div class="w">
+<div class="tag">SVĚT SE ROZŠIŘUJE</div><h2>Příběh nekončí videem.</h2>
+<p class="lead">Pixelový svět. Známé tváře. Další volby. Chystáme retro hru podle seriálu – s volbami, které rozhodnou o konci.</p>
+<div class="gw"><div class="hud">100 MILIONŮ · SCÉNA_001<br>&gt; NAČÍTÁ SE DALŠÍ KAPITOLA<span class="blink">_</span><br><span>ŽÁDNÝ CÍL NENÍ BEZ VOLBY.</span></div><div class="stage" data-scene="game"><canvas></canvas></div></div>
+<div class="bs" style="margin-top:20px"><span class="price">PŘIPRAVUJEME</span><span class="px" style="align-self:center">HRA JE VE VÝVOJI · DATUM SPUŠTĚNÍ OZNÁMÍME</span></div>
+</div></section>
+
+<style>
+.inside{border-top:1px solid var(--line);text-align:center}
+.inside h2{font-size:clamp(40px,7vw,80px)}.inside .bs{justify-content:center;margin-top:26px}
+.close .stage{height:200px;margin:30px auto 0;max-width:640px;border:0;background:none}
+</style>
+<section class="inside reveal" id="sledovat"><div class="w">
+<p class="px" style="color:var(--g)">● NOVÁ KAPITOLA NALEZENA_</p>
+<h2>Jsi uvnitř.</h2>
+<p class="lead" style="margin:16px auto">Nové díly, výsledky hlasování a novinky o hře. Sleduj příběh mimo feed:</p>
+<div class="bs"><a class="btn f" href="https://www.instagram.com/truecrime.cz/">Instagram ↗</a><a class="btn" href="https://www.youtube.com/@tajnespisytruecrimecz">YouTube ↗</a><a class="btn" href="https://open.spotify.com/show/45GUIQk2bQNPtRgUGMGAJQ">Spotify ↗</a><a class="btn" href="https://podcasts.apple.com/podcast/id6839392396">Apple Podcasts ↗</a></div>
+<div class="close"><div class="stage" data-scene="close"><canvas></canvas><div class="msg" style="left:0;right:0;text-align:center">POKRAČOVÁNÍ PŘÍŠTĚ_</div></div></div>
+</div></section>
+
+<style>
+#firmy{border-top:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--mute);font-size:14px}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}footer nav{all:unset;display:flex;gap:16px;flex-wrap:wrap}footer a{text-decoration:none}
+</style>
+<section id="firmy" class="reveal"><div class="w two">
+<div><div class="tag">PRO ZNAČKY A KREATIVNÍ PARTNERY</div><h2>Postavme něco, co do příběhu patří.</h2>
+<p class="lead">Kurýr, bistro, auto, telefon, zásilka – v příběhu je spousta míst, kde může přirozeně zaznít vaše značka. Spolupráci domluvíme individuálně, zvlášť od jmen diváků.</p></div>
+<div class="vbox"><p style="margin:0 0 14px">Napište nám zprávu na Instagram:</p><a class="btn f" href="https://www.instagram.com/truecrime.cz/">@truecrime.cz ↗</a></div>
+</div></section>
+<footer><div class="w"><span>© 2026 100 MILIONŮ · Tajné spisy – True Crime &amp; Scam CZ</span><nav><a href="#archiv">Archiv</a><a href="#tapety">Tapety</a><a href="#navod">Návod</a><a href="#firmy">Spolupráce</a><a href="#top">Nahoru ↑</a></nav><span>Smyšlený příběh. Postavy a místa jsou vymyšlené.</span></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RED=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let paused=RED;try{if(localStorage.getItem('m100-motion')==='paused')paused=true}catch(e){}
+// ---------- sprites
+const SH={run:{src:'run.png',w:88,n:8,fps:12},call:{src:'call.png',w:84,n:8},walk:{src:'walk.png',w:98,n:8}};const FH=140;
+for(const k in SH){const im=new Image();im.src=SH[k].src;SH[k].img=im}
+// walk sheet: 0-3 walk, 4 look around, 5 pickup, 6 phone, 7 scared
+function drawSpr(x,sheet,f,px,base,dir,sc){const s=SH[sheet];if(!s.img.complete||!s.img.naturalWidth)return;const w=s.w*sc,h=FH*sc;x.save();x.translate(px,base);if(dir<0)x.scale(-1,1);x.imageSmoothingEnabled=false;x.drawImage(s.img,f*s.w,0,s.w,FH,-w/2,-h,w,h);x.restore()}
+function callFrame(e){if(e<.3)return 1;if(e<.7)return 2;if(e<1)return 3;if(e<3)return [4,5,4,5][Math.floor((e-1)*5)%4];if(e<3.3)return 6;if(e<3.6)return 7;return 0}
+const scenes=$$('[data-scene]').map(el=>({el,type:el.dataset.scene,cv:el.querySelector('canvas'),msg:el.querySelector('.msg'),t:0,vis:false,parts:[],W:0,H:0}));
+function size(s){const r=s.cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);s.W=r.width;s.H=r.height;s.cv.width=r.width*d;s.cv.height=r.height*d;s.ctx=s.cv.getContext('2d');s.ctx.setTransform(d,0,0,d,0,0)}
+scenes.forEach(size);addEventListener('resize',()=>scenes.forEach(size));
+const io=new IntersectionObserver(es=>es.forEach(e=>{const s=scenes.find(s=>s.el===e.target);if(s)s.vis=e.isIntersecting}),{threshold:.05});scenes.forEach(s=>io.observe(s.el));
+function R(x,c,a,b,w,h){x.fillStyle=c;x.fillRect(a,b,w,h)}
+function bill(x,p){x.save();x.translate(p.x,p.y);x.rotate(p.r);R(x,'#b9786a',-10,-5,20,10);R(x,'#ecc6b4',-8,-3,16,6);R(x,'#b9786a',-2,-2,5,4);x.restore()}
+function road(s,x,y){R(x,'#151a1c',0,y,s.W,s.H-y);R(x,'#1f3a22',0,y,s.W,1);for(let i=-((s.t*90)%70);i<s.W;i+=70)R(x,'#3a4246',i,y+Math.min(28,(s.H-y)/2),34,3)}
+function gust(s,px,y,n){for(let i=0;i<n;i++)s.parts.push({x:px,y:y-40-Math.random()*30,vx:-40-Math.random()*80,vy:-60-Math.random()*70,r:Math.random()*3,vr:(Math.random()-.5)*7,life:2})}
+function parts(s,x,dt,floor){for(const p of s.parts){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=120*dt;p.r+=p.vr*dt;if(p.y>floor){p.y=floor;p.vx*=.6;p.vy=0;p.vr=0}p.life-=dt}s.parts=s.parts.filter(p=>p.life>0);s.parts.forEach(p=>bill(x,p))}
+function setMsg(s,m){if(s.msg&&s.msg.textContent!==m)s.msg.textContent=m}
+// ---------- choreography
+function hero(s,x,dt){const sc=s.W<700?.75:.95,sp=s.W<700?120:190,base=s.H-26,stop=s.W*(s.W<700?.62:.74),runIn=(stop+80)/sp,cyc=runIn+4.4+(s.W-stop+120)/sp+2,p=s.t%cyc;
+ road(s,x,base);let px,sh='run',f=Math.floor(s.t*12)%8,dir=1,glow=false;
+ if(p<runIn){px=-80+p*sp;if(Math.random()<dt*3)gust(s,px-20,base,1);setMsg(s,'ZBÝVÁ 13 MINUT_')}
+ else if(p<runIn+4.4){px=stop;const e=p-runIn;sh='call';f=callFrame(e);glow=e>.3&&e<3.4;setMsg(s,e<1?'NOVÁ ZPRÁVA_':'„JEDEN SI NECH. DRUHÝ VRAŤ.“')}
+ else{px=stop+(p-runIn-4.4)*sp;if(Math.random()<dt*4)gust(s,px-20,base,1);setMsg(s,'KAŽDÁ VOLBA MÁ SVÉ NÁSLEDKY.')}
+ parts(s,x,dt,base-2);R(x,'rgba(0,0,0,.35)',px-30*sc,base-3,60*sc,5);
+ if(glow){const g=x.createRadialGradient(px+18*sc,base-110*sc,2,px+18*sc,base-110*sc,60*sc);g.addColorStop(0,'rgba(120,220,255,.45)');g.addColorStop(1,'rgba(120,220,255,0)');x.fillStyle=g;x.fillRect(px-60,base-200,160,160)}
+ drawSpr(x,sh,f,px,base,dir,sc)}
+function inter(s,x,dt){const sc=s.W<700?.75:.95,sp=s.W<700?120:180,base=s.H-30,stop=s.W*.32,pick=s.W*.52,runIn=(s.W+80-stop)/sp,turn=runIn+1.4,back=turn+(pick-stop)/(sp*.45),pk=back+1.2,ph=pk+2.6,cyc=ph+(pick+100)/sp+1.5,p=s.t%cyc;
+ road(s,x,base);let px,sh='run',f=Math.floor(s.t*12)%8,dir=-1,showBill=false;
+ const dropT=(s.W+80-pick)/sp;showBill=p>dropT&&p<pk;
+ if(p<runIn){px=s.W+80-p*sp;setMsg(s,'POKRAČUJ_')}
+ else if(p<turn){px=stop;sh='walk';f=4;dir=-1;setMsg(s,'NĚCO TI VYPADLO_')}
+ else if(p<back){px=stop+(p-turn)*sp*.45;sh='walk';f=Math.floor(s.t*8)%4;dir=1;setMsg(s,'NIC NENECHÁVEJ ZA SEBOU_')}
+ else if(p<pk){px=pick;sh='walk';f=5;dir=1}
+ else if(p<ph){px=pick;sh='walk';f=6;dir=1;setMsg(s,'NOVÁ ZPRÁVA: CO TEĎ?')}
+ else{px=pick-(p-ph)*sp;setMsg(s,'POKRAČUJ_')}
+ if(showBill)bill(x,{x:pick+26*sc,y:base-4,r:.3});
+ R(x,'rgba(0,0,0,.35)',px-30*sc,base-3,60*sc,5);drawSpr(x,sh,f,px,base,dir,sc)}
+function game(s,x,dt){const W=s.W,H=s.H,gy=H*.6;
+ x.fillStyle='#f0ecd2';const mx=W*.82,my=60;x.beginPath();x.arc(mx,my,26,0,7);x.fill();x.fillStyle='rgba(240,236,210,.12)';x.beginPath();x.arc(mx,my,48,0,7);x.fill();
+ for(let i=0;i<60;i++)R(x,'rgba(255,255,255,.6)',(i*137)%W,(i*53)%(gy-40),2,2);
+ for(let i=0;i<W;i+=40){const h=40+((i*13)%50);R(x,'#0d1a24',i,gy-h,42,h)}
+ for(const tx of [W*.12,W*.3,W*.9]){R(x,'#3a2a1c',tx-4,gy-26,8,26);x.fillStyle='#1c3a20';for(let k=0;k<4;k++){x.fillRect(tx-28+k*7,gy-30-k*16,56-k*14,16)}}
+ R(x,'#2b2f34',W*.62-3,gy-70,6,70);R(x,'#1e5a2a',W*.62-46,gy-92,92,28);x.fillStyle='#e9f5e4';x.font='9px "Press Start 2P"';x.textAlign='center';x.fillText('MERCEROVA 18',W*.62,gy-74);x.textAlign='left';
+ R(x,'#141a14',0,gy,W,H-gy);R(x,'#1f2a1f',0,gy,W,3);for(let i=-((s.t*40)%40);i<W;i+=40)R(x,'#263326',i,gy+30,20,4);
+ const px=W*.45+Math.sin(s.t*.4)*W*.18,dir=Math.cos(s.t*.4)>0?1:-1;R(x,'rgba(0,0,0,.4)',px-26,gy+40-3,52,5);drawSpr(x,'run',Math.floor(s.t*12)%8,px,gy+40,dir,.8)}
+function close(s,x,dt){const base=s.H-20,px=s.W/2;R(x,'#1f3a22',0,base,s.W,1);const e=s.t%6;const f=e<4.2?callFrame(e):0;
+ if(e>.3&&e<3.4){const g=x.createRadialGradient(px+20,base-115,2,px+20,base-115,60);g.addColorStop(0,'rgba(120,220,255,.4)');g.addColorStop(1,'rgba(120,220,255,0)');x.fillStyle=g;x.fillRect(px-80,base-200,200,180)}
+ R(x,'rgba(0,0,0,.35)',px-30,base-3,60,5);drawSpr(x,'call',f,px,base,1,.95)}
+const F={hero,inter,game,close};
+let last=performance.now();
+function frame(t){const dt=Math.min(.05,(t-last)/1000);last=t;
+ for(const s of scenes){if(!s.vis||!s.ctx)continue;if(!paused)s.t+=dt;s.ctx.clearRect(0,0,s.W,s.H);F[s.type](s,s.ctx,paused?0:dt)}
+ requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+// logo mini sprite
+{const c=$('#logoC'),x=c.getContext('2d');const draw=()=>{x.clearRect(0,0,34,44);drawSpr(x,'run',0,17,44,1,.31)};SH.run.img.addEventListener('load',draw);draw()}
+// ---------- motion toggle
+const mot=$('#mot');function upd(){document.body.classList.toggle('paused',paused);mot.setAttribute('aria-pressed',paused);mot.querySelector('span').textContent=paused?'Spustit pohyb':'Zastavit pohyb'}upd();
+mot.addEventListener('click',()=>{paused=!paused;try{localStorage.setItem('m100-motion',paused?'paused':'on')}catch(e){}upd()});
+// ---------- music
+const a=$('#aud'),mb=$('#mus');a.volume=0;let ft;function fade(to){clearInterval(ft);ft=setInterval(()=>{const d=to-a.volume;if(Math.abs(d)<.02){a.volume=to;clearInterval(ft);if(!to)a.pause();return}a.volume=Math.max(0,Math.min(1,a.volume+Math.sign(d)*.02))},40)}
+mb.addEventListener('click',()=>{const on=!mb.classList.contains('on');mb.classList.toggle('on',on);mb.setAttribute('aria-pressed',on);mb.querySelector('span').textContent=on?'Hudba hraje':'Hudba';if(on)a.play().then(()=>fade(.55)).catch(()=>{mb.classList.remove('on');mb.querySelector('span').textContent='Hudba'});else fade(0)});
+// ---------- menu, progress, reveal
+$('#mbtn').addEventListener('click',e=>{const o=$('#nl').classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)});$$('#nl a').forEach(l=>l.addEventListener('click',()=>$('#nl').classList.remove('open')));
+const prog=$('#prog');function pr(){const h=document.documentElement.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%'}addEventListener('scroll',pr,{passive:true});pr();
+if(!RED){const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pend');ro.unobserve(e.target)}}),{threshold:.08});$$('.reveal').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('pend');ro.observe(el)}})}
+// vote bars + choice hover
+// ===== HLASOVÁNÍ DÍLU 2 – sem se zapisuje průběžný počet hlasů z komentářů =====
+const VOTE={a:0,b:0,updated:'',closed:false,ep2:''};
+if(VOTE.ep2)$$('[data-ep2]').forEach(l=>l.href=VOTE.ep2);
+const tot=VOTE.a+VOTE.b;
+if(VOTE.closed)$('#vst').textContent='HLASOVÁNÍ UZAVŘENO';
+if(tot){const pa=Math.round(VOTE.a/tot*100);$('#pa').textContent=pa+' %';$('#pb').textContent=(100-pa)+' %';$('#vnote').textContent='Sečteno '+tot+' hlasů z komentářů'+(VOTE.updated?' · stav k '+VOTE.updated:'')+'.';
+ const vb=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$('#ba').style.width=pa+'%';$('#bb').style.width=(100-pa)+'%';vb.disconnect()}}),{threshold:.3});vb.observe($('#hlas'))}
+else{$('#pa').textContent='–';$('#pb').textContent='–';$('#vnote').textContent='Hlasy z komentářů na Instagramu a YouTube sčítáme průběžně. První čísla tu budou brzy po vydání dílu.'}
+$$('[data-choice]').forEach(el=>{const on=()=>$('#hlas').classList.add('ch-'+el.dataset.choice),off=()=>$('#hlas').classList.remove('ch-'+el.dataset.choice);el.addEventListener('mouseenter',on);el.addEventListener('mouseleave',off);el.addEventListener('focus',on);el.addEventListener('blur',off)});
+// ---------- episodes carousel
+const eps=[{n:'DÍL 1',q:'Vrátíš je?',img:'d1.jpg',url:'https://www.instagram.com/truecrime.cz/reel/Dg11IdMta2y/',t:'Našel jsi 100 milionů v pětistovkách.'},{n:'DÍL 2 · NEJNOVĚJŠÍ',q:'Věříš mu?',img:'d2.jpg',url:'https://www.instagram.com/truecrime.cz/reels/',t:'Starý kamarád ví příliš moc.'}];
+const car=$('#car');car.innerHTML=eps.map(e=>`<a class="ep" href="${e.url}"><img src="${e.img}" alt="${e.n}" loading="lazy"><div><small>${e.n}</small><h3>${e.q}</h3><span>${e.t}</span></div></a>`).join('')+`<div class="ep next"><div><small>DÍL 3</small><h3>Rozhoduješ ty</h3><span>Hlasuj v komentářích u dílu 2.</span></div></div>`;
+const stepC=d=>{const c=car.firstElementChild;car.scrollBy({left:d*(c.getBoundingClientRect().width+16),behavior:'smooth'})};
+$('#cp').addEventListener('click',()=>stepC(-1));$('#cn').addEventListener('click',()=>stepC(1));
+car.addEventListener('keydown',e=>{if(e.key==='ArrowRight')stepC(1);if(e.key==='ArrowLeft')stepC(-1)});car.tabIndex=0;
+let auto=!RED;$('#cpl').addEventListener('click',e=>{auto=!auto;e.currentTarget.textContent=auto?'Ⅱ':'▶';e.currentTarget.setAttribute('aria-label',auto?'Zastavit posun':'Spustit posun')});
+setInterval(()=>{if(!auto||paused)return;if(car.scrollLeft+car.clientWidth>=car.scrollWidth-4)car.scrollTo({left:0,behavior:'smooth'});else stepC(1)},4000);
+// ---------- wallpapers + lightbox
+const ws=['w1.jpg','w2.jpg','w3.jpg','w4.jpg','w5.jpg','t1.jpg','t2.jpg','t3.jpg'];
+$('#gal').innerHTML=ws.map((s,i)=>`<button type="button" data-i="${i}" aria-label="Zvětšit tapetu ${i+1}"><img src="${s}" alt="Tapeta ${i+1}" loading="lazy"></button>`).join('');
+const lb=$('#lb');$('#gal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;lb.querySelector('img').src=ws[b.dataset.i];lb.classList.add('on');$('#lbx').focus()});
+const cl=()=>lb.classList.remove('on');$('#lbx').addEventListener('click',cl);lb.addEventListener('click',e=>{if(e.target===lb)cl()});addEventListener('keydown',e=>{if(e.key==='Escape')cl()});
+// ---------- archive
+const FP='<svg class="fp" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 15V4h11M41 4h11v11M52 41v11H41M15 52H4V41" stroke-width="2.6"/><path d="M18 22a11 11 0 0 1 20 1"/><path d="M16 28a12 12 0 0 1 24 0c0 4-1 8-3 11"/><path d="M20 30a8 8 0 0 1 16-1c0 5-1 9-4 13"/><path d="M24 31a4 4 0 0 1 8 0c0 6-2 10-5 13"/><path d="M28 31c0 5-1 9-4 12"/><path d="M16 34c0 3 1 6 2 8"/><path d="M20 37c1 3 1 5 3 7"/><path d="M14 18a16 16 0 0 1 28 0"/></svg>';
+const PARTS=[{ep:2,img:'arch_d2.jpg',cap:'DÍL 2 · Účtenka v nonstop bistru. První komentář celého seriálu, zapsaný přímo do scény.',url:''}];
+const files=[{h:'j_korinek_',ep:2,role:'Úplně první komentář seriálu',where:'účtenka v bistru („Obsluhoval“)',s:'u'}];
+const pEl=$('#parts');pEl.innerHTML=PARTS.map((p,i)=>`<button type="button" data-i="${i}" class="${i===PARTS.length-1?'on':''}">Díl ${p.ep}<small>${files.filter(f=>f.ep===p.ep).length} jméno</small></button>`).join('');
+function showPart(i){const p=PARTS[i];$('#pimg').src=p.img;$('#pcap').textContent=p.cap;$$('#parts button').forEach((b,k)=>b.classList.toggle('on',k===i))}
+pEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showPart(+b.dataset.i)});showPart(PARTS.length-1);
+const dEl=$('#dos');
+dEl.innerHTML=files.map((f,i)=>`<div class="dossier${i===0?' open':''}"><button type="button" aria-expanded="${i===0}"><span><small>SPIS 100-${String(i+1).padStart(4,'0')}</small><b></b></span>${FP}</button><div class="body"><p class="r"></p><p class="st3"></p><p class="w2"></p><a class="ig" target="_blank" rel="noopener"></a></div></div>`).join('')+`<div class="dossier empty">SPIS 100-${String(files.length+1).padStart(4,'0')} · volné místo – může být tvoje.</div>`;
+[...dEl.querySelectorAll('.dossier:not(.empty)')].forEach((el,i)=>{const f=files[i];el.querySelector('b').textContent='@'+f.h;el.querySelector('.r').textContent=f.role;el.querySelector('.st3').textContent=(f.s==='f'?'V příběhu: díl ':'Brzy v příběhu: díl ')+f.ep;el.querySelector('.w2').textContent='Najdeš ho v dílu '+f.ep+': '+f.where+'.';const a=el.querySelector('.ig');a.href='https://www.instagram.com/'+encodeURIComponent(f.h)+'/';a.textContent='Zobrazit @'+f.h+' na Instagramu ↗';
+ el.querySelector('button').addEventListener('click',()=>{const o=el.classList.toggle('open');el.querySelector('button').setAttribute('aria-expanded',o)})});
+}
+</script>
+</body>
+</html>
