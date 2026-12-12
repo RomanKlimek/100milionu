@@ -33,6 +33,7 @@ h2{letter-spacing:.005em}
 .tag::before{content:"";display:inline-block;width:8px;height:8px;background:var(--g);margin-right:10px;vertical-align:1px;box-shadow:0 0 10px var(--g)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
@@ -412,5 +413,6 @@ dEl.innerHTML=files.map((f,i)=>`<div class="dossier${i===0?' open':''}"><button 
  el.querySelector('button').addEventListener('click',()=>{const o=el.classList.toggle('open');el.querySelector('button').setAttribute('aria-expanded',o)})});
 }
 </script>
+<script>document.addEventListener('click',e=>{const a=e.target.closest('a[href^="http"]');if(!a)return;try{const h=new URL(a.href).hostname.replace('www.','');window.va('event',{name:'Odkaz ven',data:{kam:h,text:(a.textContent||'').trim().slice(0,40)}})}catch(_){}});</script>
 </body>
 </html>
