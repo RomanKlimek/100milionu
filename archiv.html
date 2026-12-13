@@ -100,7 +100,7 @@ footer{border-top:1px solid var(--line);padding:28px 24px;color:var(--mute);font
 <div><strong id="s3">0</strong><span>BRZY V PŘÍBĚHU</span></div>
 </div>
 <section class="proof">
-<div class="vwrap"><span class="vtag" id="vtag">● ZÁZNAMY · DÍL 2</span><video id="pvid" muted loop playsinline autoplay preload="metadata" poster="zaznamy.jpg"><source src="zaznamy.mp4" type="video/mp4"></video></div>
+<div class="vwrap"><span class="vtag" id="vtag">● DÍL 2</span><video id="pvid" muted loop playsinline autoplay preload="metadata" poster="klip_d2.jpg"><source src="klip_d2.mp4" type="video/mp4"></video></div>
 <div>
 <div class="eyebrow">Z OPRAVDOVÝCH DÍLŮ</div>
 <h2>Skutečná jména.<em>V našem světě.</em></h2>
@@ -132,16 +132,16 @@ footer{border-top:1px solid var(--line);padding:28px 24px;color:var(--mute);font
 <footer>© 2026 100 MILIONŮ · Tajné spisy – True Crime &amp; Scam CZ · Příběh je smyšlený.</footer>
 <script>
 // === DATA: po vydání dílu změň s:'u' na s:'f' a doplň where/url ===
-const PARTS=[{ep:2,live:false,vid:'',img:'',desc:'DÍL 2 · Vychází 13. 12. Kde se jméno objeví? Překvapení – koukni se na díl a najdi ho.'}];
-const FILES=[{h:'j_korinek_',ep:2,date:'13. 12. 2026',why:'Jako úplně první člověk napsal komentář pod první reels.',where:'',url:'',s:'u'}];
+const PARTS=[{ep:2,live:true,vid:'klip_d2.mp4',img:'klip_d2.jpg',desc:'DÍL 2 · Účtenka, SPZ, mobil i cedule v bistru – všech 6 jmen z dílu 1 je schovaných přímo v příběhu.'},{ep:3,live:false,vid:'',img:'',desc:'DÍL 3 · Připravujeme. Úplně první komentář pod dílem 2 se objeví v dílu 3.'}];
+const FILES=[{h:'j_korinek_',ep:2,date:'13. 12. 2026',why:'Jako úplně první člověk napsal komentář pod první reels.',where:'na účtence v bistru (0:27)',url:'https://www.instagram.com/truecrime.cz/reel/Dg4W_cht4Ay/',s:'f'},{h:'a3ri_834',ep:2,date:'13. 12. 2026',why:'Nejvychytralejší plán – peníze do prvního kufru a ten druhý prázdný vrátit.',where:'na SPZ auta, které přijíždí k bistru (0:30)',url:'https://www.instagram.com/truecrime.cz/reel/Dg4W_cht4Ay/',s:'f'},{h:'_itz._paja_',ep:2,date:'13. 12. 2026',why:'Komentář s nejvíc lajky.',where:'v Markově mobilu jako kurýr (0:53)',url:'https://www.instagram.com/truecrime.cz/reel/Dg4W_cht4Ay/',s:'f'},{h:'simon___horal',ep:2,date:'13. 12. 2026',why:'Nejchytřejší nápad – prohledat peníze, jestli v nich není AirTag.',where:'na ceduli „Štamgasti měsíce“ na okně bistra (1:07)',url:'https://www.instagram.com/truecrime.cz/reel/Dg4W_cht4Ay/',s:'f'},{h:'igorfiser2',ep:2,date:'13. 12. 2026',why:'Nejparanoidnější nápad – vyhodit telefon, aby nikdo nevěděl, kde jsou.',where:'na ceduli „Štamgasti měsíce“ na okně bistra (1:07)',url:'https://www.instagram.com/truecrime.cz/reel/Dg4W_cht4Ay/',s:'f'},{h:'vojta_bartos_i_the_best',ep:2,date:'13. 12. 2026',why:'Diplomat – vrátit a jeden si nechat.',where:'na ceduli „Štamgasti měsíce“ na okně bistra (1:07)',url:'https://www.instagram.com/truecrime.cz/reel/Dg4W_cht4Ay/',s:'f'}];
 const FP='<svg class="fp" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14V4h10M34 4h10v10M44 34v10H34M14 44H4V34"/><path d="M16 30c0-6 3-12 8-12s8 6 8 12M20 33c0-7 1-11 4-11s4 4 4 11M24 26v9M13 25c1-7 5-12 11-12s10 5 11 12"/></svg>';
 const $=s=>document.querySelector(s);
 const nj=n=>n===1?'jméno':(n<5?'jména':'jmen');
 $('#s1').textContent=FILES.length;$('#s2').textContent=FILES.filter(f=>f.s==='f').length;$('#s3').textContent=FILES.filter(f=>f.s==='u').length;
 const pEl=$('#parts');
-pEl.innerHTML=PARTS.map((p,i)=>{const n=FILES.filter(f=>f.ep===p.ep).length;return `<button type="button" data-i="${i}" class="${p.live?'':'off'}" aria-pressed="${i===PARTS.length-1}">Díl ${p.ep}<span>${p.live?n+' '+nj(n):'vychází 13. 12.'}</span></button>`}).join('');
+pEl.innerHTML=PARTS.map((p,i)=>{const n=FILES.filter(f=>f.ep===p.ep).length;return `<button type="button" data-i="${i}" class="${p.live?'':'off'}" aria-pressed="false">Díl ${p.ep}<span>${p.live?n+' '+nj(n):'připravujeme'}</span></button>`}).join('');
 function show(i){const p=PARTS[i];[...pEl.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));$('#pdesc').textContent=p.desc;if(p.live&&p.vid){const v=$('#pvid');v.poster=p.img;v.src=p.vid;v.play().catch(()=>{});$('#vtag').textContent='● DÍL '+p.ep}}
-pEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});if(PARTS.length)show(PARTS.length-1);
+pEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});if(PARTS.length){const L=PARTS.map(p=>p.live).lastIndexOf(true);show(L<0?PARTS.length-1:L)}
 let F='all',Q='';
 function render(){const list=FILES.map((f,i)=>({...f,i})).filter(f=>(F==='all'||f.s===F)&&f.h.toLowerCase().includes(Q));
 $('#dir').innerHTML=list.map((f,k)=>`<article class="file" style="--o:${k}"><div class="top"><div><small>SPIS 100M-${String(f.i+1).padStart(4,'0')}</small><h3></h3></div>${FP}</div><span class="st ${f.s}">${f.s==='f'?'V PŘÍBĚHU · DÍL '+f.ep:'BRZY · DÍL '+f.ep+' · '+f.date}</span><p class="why"></p><p class="wh"></p>${f.url?`<a class="clip" target="_blank" rel="noopener">Podívej se na moment v dílu ${f.ep} ↗</a><br>`:''}<a class="ig" target="_blank" rel="noopener"></a></article>`).join('')+(F!=='f'?`<div class="file empty" style="--o:${list.length}">SPIS 100M-${String(FILES.length+1).padStart(4,'0')}<br>volné místo – může být tvoje.</div>`:'');
