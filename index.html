@@ -522,9 +522,9 @@ if(!RED){const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersectin
 const VOTE={a:4,b:0,updated:'13. 12. 9:05',closed:false};
 const tot=VOTE.a+VOTE.b;
 if(VOTE.closed)$('#vst').textContent='HLASOVÁNÍ UZAVŘENO';
-if(tot){const pa=Math.round(VOTE.a/tot*100);$('#pa').textContent=pa+' %';$('#pb').textContent=(100-pa)+' %';$('#vnote').textContent='Sečteno '+tot+' hlasů z komentářů'+(VOTE.updated?' · stav k '+VOTE.updated:'')+'.';
+if(tot&&VOTE.closed){const pa=Math.round(VOTE.a/tot*100);$('#pa').textContent=pa+' %';$('#pb').textContent=(100-pa)+' %';$('#vnote').textContent='Sečteno '+tot+' hlasů z komentářů'+(VOTE.updated?' · stav k '+VOTE.updated:'')+'.';
  const vb=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){$('#ba').style.width=pa+'%';$('#bb').style.width=(100-pa)+'%';vb.disconnect()}}),{threshold:.3});vb.observe($('#hlas'))}
-else{$('#pa').textContent='–';$('#pb').textContent='–';$('#vnote').textContent='Hlasy z komentářů na Instagramu a YouTube sčítáme průběžně. První čísla tu budou brzy po vydání dílu.'}
+else{$('#pa').textContent='?';$('#pb').textContent='?';$('#vnote').textContent='Hlasování probíhá – výsledek prozradíme až po jeho uzavření. Napiš do komentářů A, nebo B.'}
 $$('[data-choice]').forEach(el=>{const on=()=>$('#hlas').classList.add('ch-'+el.dataset.choice),off=()=>$('#hlas').classList.remove('ch-'+el.dataset.choice);el.addEventListener('mouseenter',on);el.addEventListener('mouseleave',off);el.addEventListener('focus',on);el.addEventListener('blur',off)});
 // ---------- episodes carousel
 const eps=[{n:'DÍL 1',q:'Vrátíš je?',img:'d1.jpg',url:'https://www.instagram.com/truecrime.cz/reel/Dg11IdMta2y/',t:'Našel jsi 100 milionů v pětistovkách.'},{n:'DÍL 2',q:'Věříš mu?',img:'d2.jpg',url:'https://www.instagram.com/truecrime.cz/reel/Dg4W_cht4Ay/',t:'Starý kamarád ví příliš moc.'},{n:'DÍL 3',q:'Připravujeme',img:'',url:'',t:'Co se stane, rozhodují vaše hlasy u dílu 2.'}];
