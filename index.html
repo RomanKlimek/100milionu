@@ -327,7 +327,7 @@ details p{color:var(--mute);margin:10px 0 0}
 .dossier button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 20px;width:100%;box-sizing:border-box}
 .dossier button:focus-visible{outline:3px solid var(--y)}
 .dossier small{display:block;font:13px "IBM Plex Mono",monospace;letter-spacing:.18em;color:var(--mute);margin-bottom:8px}
-.dossier b{font-size:26px;font-weight:800;letter-spacing:-.01em}
+.dossier button>span{min-width:0;flex:1}.dossier b{display:block;font-size:clamp(18px,2vw,24px);font-weight:800;letter-spacing:-.01em;overflow-wrap:anywhere;line-height:1.15}.dossier .fp{flex:none;align-self:flex-start;margin-top:-4px}
 .fp{width:54px;height:54px;flex:none;color:var(--g)}
 .dossier .body{display:none;padding:0 20px 20px;border-top:1px solid var(--line)}
 .dossier.open .body{display:block}
