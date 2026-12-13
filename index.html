@@ -246,9 +246,9 @@ details p{color:var(--mute);margin:10px 0 0}
 .sctext b{font:800 clamp(26px,2.7vw,42px)/1 "Barlow Condensed",sans-serif;color:var(--g);text-shadow:0 0 18px rgba(168,255,62,.35);overflow-wrap:anywhere}
 .scene.face{margin-top:18px;border-color:#6b5a10}.scene.face .scl{color:var(--y)}.scene.face .scbox{background-image:linear-gradient(rgba(255,214,0,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,214,0,.06) 1px,transparent 1px)}.scene.face .c1,.scene.face .c2{border-color:var(--y)}
 .fx{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:clamp(10px,3vw,28px);padding:20px}
-.pol{background:#f3f1e9;padding:8px 8px 22px;transform:rotate(-5deg);box-shadow:0 8px 20px #0008;text-align:center;font:700 10px "IBM Plex Mono",monospace;letter-spacing:.12em;color:#333}.pol svg{display:block;width:clamp(64px,8vw,92px);height:auto;background:#c9c4b6;margin-bottom:6px}
+.pol{background:#f3f1e9;padding:8px 8px 22px;transform:rotate(-5deg);box-shadow:0 8px 20px #0008;text-align:center;font:700 10px "IBM Plex Mono",monospace;letter-spacing:.12em;color:#333}.pol{flex:none}.pol svg{display:block;width:clamp(56px,6vw,80px);height:auto;background:#c9c4b6;margin-bottom:6px}
 .fxa{width:52px;color:var(--y);filter:drop-shadow(0 0 6px rgba(255,214,0,.6));animation:neonf 6.5s linear infinite}
-.chr{text-align:center}.chr svg{width:clamp(70px,9vw,104px);height:auto;filter:drop-shadow(0 0 14px rgba(255,214,0,.35))}.chr b{display:block;font:800 clamp(20px,2vw,30px)/1 "Barlow Condensed",sans-serif;color:var(--y);margin-top:6px}.chr span{font:500 10px "IBM Plex Mono",monospace;letter-spacing:.2em;color:#b9c2c4}
+.sheet{margin:0;flex:1;max-width:520px}.sheet img{display:block;width:100%;height:auto;border:2px solid var(--y);box-shadow:0 0 22px rgba(255,214,0,.25)}.sheet figcaption{font:500 10px "IBM Plex Mono",monospace;letter-spacing:.18em;color:var(--y);margin-top:8px;text-align:center}.scene.face .scbox{min-height:300px}@media(max-width:600px){.fx{flex-direction:column}.fxa{transform:rotate(90deg)}.scene.face .scbox{min-height:440px}}.chr{text-align:center}.chr svg{width:clamp(70px,9vw,104px);height:auto;filter:drop-shadow(0 0 14px rgba(255,214,0,.35))}.chr b{display:block;font:800 clamp(20px,2vw,30px)/1 "Barlow Condensed",sans-serif;color:var(--y);margin-top:6px}.chr span{font:500 10px "IBM Plex Mono",monospace;letter-spacing:.2em;color:#b9c2c4}
 .scspr{position:absolute;right:18px;bottom:0;width:98px;height:140px;background:url(walk.png) -588px 0/784px 140px no-repeat;image-rendering:pixelated;transform:scale(1.1);transform-origin:bottom right}
 .camlead{font-weight:800;font-size:clamp(20px,1.8vw,26px);line-height:1.35;margin:0 0 20px}
 .camp{font-size:clamp(16px,1.3vw,19px);line-height:1.7;color:#dfe4e2;margin:0 0 18px}.camp b{color:var(--ink)}
@@ -288,7 +288,7 @@ details p{color:var(--mute);margin:10px 0 0}
 <div class="fx">
 <div class="pol"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="30" r="15" fill="#8d877a"/><path d="M12 80c2-20 14-30 28-30s26 10 28 30z" fill="#8d877a"/></svg>TVOJE FOTKA</div>
 <div class="fxa" aria-hidden="true"><svg viewBox="0 0 52 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h44M34 2l12 10-12 10"/></svg></div>
-<div class="chr"><svg viewBox="0 0 90 110" aria-hidden="true"><path d="M20 34c0-16 11-26 25-26s25 10 25 26v6H20z" fill="#1d2a44"/><circle cx="45" cy="44" r="18" fill="#f1c9a0"/><path d="M26 40c4-8 12-12 19-12s15 4 19 12" fill="#e7b84a"/><circle cx="39" cy="45" r="2" fill="#222"/><circle cx="51" cy="45" r="2" fill="#222"/><path d="M40 53q5 4 10 0" stroke="#7a3b2a" stroke-width="2" fill="none"/><path d="M14 110c2-26 14-40 31-40s29 14 31 40z" fill="#5d6166"/><path d="M28 76l10 34h14l10-34" fill="#ffd600"/></svg><b>TY</b><span>POSTAVA V PŘÍBĚHU</span></div>
+<figure class="sheet"><img src="podobizna.jpg" alt="Ukázka podobizny: postava ze všech stran a s různými výrazy" loading="lazy"><figcaption>TVOJE POSTAVA · ZE VŠECH STRAN · VŠECHNY VÝRAZY</figcaption></figure>
 </div>
 </div></div>
 </div>
