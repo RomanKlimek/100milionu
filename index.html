@@ -244,15 +244,20 @@ details p{color:var(--mute);margin:10px 0 0}
 .scbox .c1,.scbox .c2{position:absolute;top:0;width:22px;height:22px;border-top:2px solid var(--g)}.scbox .c1{left:0;border-left:2px solid var(--g)}.scbox .c2{right:0;border-right:2px solid var(--g)}
 .sctext{position:absolute;left:26px;right:120px;bottom:22px;display:flex;flex-direction:column;gap:12px}.sctext span{font:500 11px "IBM Plex Mono",monospace;letter-spacing:.2em;color:#b9c2c4}
 .sctext b{font:800 clamp(26px,2.7vw,42px)/1 "Barlow Condensed",sans-serif;color:var(--g);text-shadow:0 0 18px rgba(168,255,62,.35);overflow-wrap:anywhere}
+.scene.face{margin-top:18px;border-color:#6b5a10}.scene.face .scl{color:var(--y)}.scene.face .scbox{background-image:linear-gradient(rgba(255,214,0,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,214,0,.06) 1px,transparent 1px)}.scene.face .c1,.scene.face .c2{border-color:var(--y)}
+.fx{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:clamp(10px,3vw,28px);padding:20px}
+.pol{background:#f3f1e9;padding:8px 8px 22px;transform:rotate(-5deg);box-shadow:0 8px 20px #0008;text-align:center;font:700 10px "IBM Plex Mono",monospace;letter-spacing:.12em;color:#333}.pol svg{display:block;width:clamp(64px,8vw,92px);height:auto;background:#c9c4b6;margin-bottom:6px}
+.fxa{width:52px;color:var(--y);filter:drop-shadow(0 0 6px rgba(255,214,0,.6));animation:neonf 6.5s linear infinite}
+.chr{text-align:center}.chr svg{width:clamp(70px,9vw,104px);height:auto;filter:drop-shadow(0 0 14px rgba(255,214,0,.35))}.chr b{display:block;font:800 clamp(20px,2vw,30px)/1 "Barlow Condensed",sans-serif;color:var(--y);margin-top:6px}.chr span{font:500 10px "IBM Plex Mono",monospace;letter-spacing:.2em;color:#b9c2c4}
 .scspr{position:absolute;right:18px;bottom:0;width:98px;height:140px;background:url(walk.png) -588px 0/784px 140px no-repeat;image-rendering:pixelated;transform:scale(1.1);transform-origin:bottom right}
 .camlead{font-weight:800;font-size:clamp(20px,1.8vw,26px);line-height:1.35;margin:0 0 20px}
 .camp{font-size:clamp(16px,1.3vw,19px);line-height:1.7;color:#dfe4e2;margin:0 0 18px}.camp b{color:var(--ink)}
-.paths{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:8px}.pth{border:1px solid var(--line);padding:20px;background:#111618;display:flex;flex-direction:column;gap:8px}.pth.free{border-color:var(--g)}.pth b{font-size:19px}.pth p{margin:0 0 6px;color:#9aa5a8;font-size:15px}.pth p b{font-size:inherit;color:var(--ink)}.pth .btn{margin-top:auto;justify-content:center;text-align:center;font-size:15px}.ptag{align-self:flex-start;font:700 11px "IBM Plex Mono",monospace;letter-spacing:.14em;padding:4px 8px;background:var(--g);color:#0b1a0c}.ptag.y{background:var(--y);color:#111}
-@media(max-width:700px){.paths{grid-template-columns:minmax(0,1fr)}}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}.pth{border:1px solid var(--line);padding:20px;background:#111618;display:flex;flex-direction:column;gap:8px}.pth.free{border-color:var(--g)}.pth b{font-size:19px}.pth p{margin:0 0 6px;color:#9aa5a8;font-size:15px}.pth p b{font-size:inherit;color:var(--ink)}.pth .btn{margin-top:auto;justify-content:center;text-align:center;font-size:15px}.ptag{align-self:flex-start;font:700 11px "IBM Plex Mono",monospace;letter-spacing:.14em;padding:4px 8px;background:var(--g);color:#0b1a0c}.ptag.y{background:#3ee0ff;color:#06222a}.ptag.f{background:var(--y);color:#111}.pth.face{border-color:var(--y);background:linear-gradient(180deg,#2a2406,#111618 60%)}.pth.sure{border-color:#3ee0ff}.pth.face .btn{background:var(--y);color:#111;border-color:var(--y)}.pth.sure .btn{border-color:#3ee0ff;color:#3ee0ff;background:transparent}.pth.sure .btn:hover{background:#3ee0ff;color:#06222a}
+@media(max-width:900px){.paths{grid-template-columns:minmax(0,1fr)}}
 .camsteps{display:grid;gap:22px;margin:30px 0}.camsteps>div{border-left:1px solid #2c5a2c;padding-left:24px}
 .camsteps span{font:500 12px "IBM Plex Mono",monospace;letter-spacing:.16em;color:var(--g)}.camsteps b{display:block;font-size:20px;margin:8px 0 6px}.camsteps p{margin:0;color:#9aa5a8}
 @media(max-width:900px){.cam{grid-template-columns:minmax(0,1fr)}.scspr{transform:scale(.85)}}
-@media(prefers-reduced-motion:reduce){.camarrow{animation:none}}
+@media(prefers-reduced-motion:reduce){.camarrow,.fxa{animation:none}}
 
 .mock{position:relative;border:1px solid var(--line);overflow:hidden}
 .mock img{width:100%;display:block;filter:brightness(.75)}
@@ -277,22 +282,28 @@ details p{color:var(--mute);margin:10px 0 0}
 <div class="sctext"><span>NA OBRAZOVCE.</span><b>@TVOJE_JMENO</b><span>SOUČÁST PŘÍBĚHU.</span></div>
 <div class="scspr" aria-hidden="true"></div>
 </div></div>
+<div class="scene face">
+<div class="sct"><span>SCÉNA / TVOJE PODOBIZNA</span><span class="scl">● ROČNÍ GENVORI PRO · 90 €</span></div>
+<div class="scbox"><i class="c1"></i><i class="c2"></i>
+<div class="fx">
+<div class="pol"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="30" r="15" fill="#8d877a"/><path d="M12 80c2-20 14-30 28-30s26 10 28 30z" fill="#8d877a"/></svg>TVOJE FOTKA</div>
+<div class="fxa" aria-hidden="true"><svg viewBox="0 0 52 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h44M34 2l12 10-12 10"/></svg></div>
+<div class="chr"><svg viewBox="0 0 90 110" aria-hidden="true"><path d="M20 34c0-16 11-26 25-26s25 10 25 26v6H20z" fill="#1d2a44"/><circle cx="45" cy="44" r="18" fill="#f1c9a0"/><path d="M26 40c4-8 12-12 19-12s15 4 19 12" fill="#e7b84a"/><circle cx="39" cy="45" r="2" fill="#222"/><circle cx="51" cy="45" r="2" fill="#222"/><path d="M40 53q5 4 10 0" stroke="#7a3b2a" stroke-width="2" fill="none"/><path d="M14 110c2-26 14-40 31-40s29 14 31 40z" fill="#5d6166"/><path d="M28 76l10 34h14l10-34" fill="#ffd600"/></svg><b>TY</b><span>POSTAVA V PŘÍBĚHU</span></div>
+</div>
+</div></div>
 </div>
 <div class="camr">
 <p class="camlead">Nebuď jen divák. Ať tvoje jméno uvidí všichni.</p>
 <p class="camp">Jména autorů nejlepších komentářů dáme přímo do děje – na displej telefonu, na zvonek, na poznávací značku auta nebo kamkoli jinam, kam nás příběh zavede. Uvidí je <b>tisíce lidí</b> na Instagramu, YouTube i TikToku.</p>
-<p class="camp">Máš dvě možnosti: <b>zdarma</b> za dobrý komentář, nebo <b>s jistotou</b> jako bonus k předplatnému GENVORI PRO.</p>
+<p class="camp">Máš tři možnosti: <b>vlastní podobiznu</b> s ročním GENVORI PRO, <b>@jméno s jistotou</b> ke každému předplatnému PRO, nebo <b>zdarma</b> za dobrý komentář.</p>
 <div class="camsteps">
 <div><span>01 / NAPIŠ KOMENTÁŘ</span><b>Hlasuj pro A, nebo B.</b><p>Napiš, co má hrdina udělat a proč. Čím lepší nápad, tím větší šance.</p></div>
 <div><span>02 / VYBEREME NEJLEPŠÍ</span><b>Vybereme ty nejlepší.</b><p>Po skončení hlasování vybereme komentáře, které nás nejvíc zaujaly – první, nejvtipnější a nejchytřejší.</p></div>
 <div><span>03 / OBJEVÍŠ SE V DÍLU</span><b>Objevíš se v příběhu.</b><p>Tvoje @jméno bude přímo ve scéně a v Archivu dostaneš vlastní spis. Kde přesně, záleží na ději.</p></div>
 </div>
-<div class="paths">
-<div class="pth free"><span class="ptag">ZDARMA</span><b>Napiš komentář</b><p>Nejlepší komentáře vybíráme do dalšího dílu. Nic neplatíš, ale místo ti zaručit nemůžeme.</p><a class="btn f pulse" href="https://www.instagram.com/truecrime.cz/reels/" target="_blank" rel="noopener">Jdu komentovat ↗</a></div>
-<div class="pth sure"><span class="ptag y">S JISTOTOU · BONUS</span><b>Kup si GENVORI PRO</b><p>Ke každému předplatnému PRO máš jisté místo: <b>tvoje @jméno se objeví v jednom z dalších dílů</b>. S ročním PRO za 90 € můžeš navíc dostat <b>vlastní podobiznu – postavu, která vypadá jako ty</b>, pokud o ni stojíš. Po nákupu nám pošli na Instagram @truecrime.cz své @jméno, potvrzení o platbě a k podobizně i svoji fotku.</p><a class="btn" href="/tvor">Chci jistotu – od 7,50 € →</a></div>
 </div>
-</div>
-</div></div></section>
+</div><div class="paths"><div class="pth face"><span class="ptag f">ROČNĚ · 90 €</span><b>Tvoje podobizna v seriálu</b><p>S ročním GENVORI PRO za 90 € (7,50 € měsíčně) nakreslíme <b>postavu, která vypadá jako ty</b>, a objeví se přímo v příběhu – i s tvým @jménem. Jen pokud o to stojíš. Po nákupu nám pošli na Instagram @truecrime.cz potvrzení o platbě, své @jméno a fotku.</p><a class="btn" href="https://genvori.ai/pricing.html?utm_source=100milionu&amp;utm_medium=web&amp;utm_content=podobizna" target="_blank" rel="noopener">Chci podobiznu – 90 € ročně ↗</a></div><div class="pth sure"><span class="ptag y">S JISTOTOU · GENVORI PRO</span><b>Tvoje @jméno v příběhu</b><p>Ke každému předplatnému GENVORI PRO (od 12 € měsíčně) máš jisté místo: <b>tvoje @jméno se objeví v jednom z dalších dílů</b>. Po nákupu nám pošli na Instagram @truecrime.cz své @jméno a potvrzení o platbě.</p><a class="btn" href="/tvor">Chci jméno s jistotou →</a></div><div class="pth free"><span class="ptag">ZDARMA</span><b>Napiš komentář</b><p>Nejlepší komentáře vybíráme do dalšího dílu. Nic neplatíš, ale místo ti zaručit nemůžeme.</p><a class="btn f pulse" href="https://www.instagram.com/truecrime.cz/reels/" target="_blank" rel="noopener">Jdu komentovat ↗</a></div></div>
+</div></section>
 
 <style>
 #archiv{border-top:1px solid var(--line)}
